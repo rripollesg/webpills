@@ -45,6 +45,7 @@ export const fr: UI = {
 			'SUIVI DE GROSSESSE',
 			'ALERTES CLINIQUES INDICATIVES',
 			'HABITUDES ET ALIMENTATION',
+			'ALLERGIES',
 			'COMMANDES VOCALES',
 			'WIDGETS ANDROID',
 			'PILLS TV',
@@ -59,7 +60,7 @@ export const fr: UI = {
 		eyebrow: 'Fonctions',
 		title: "Tout ce qu'il faut pour prendre soin de votre santé",
 		description:
-			'Médicaments, historique, journal, cycle, grossesse, constantes et IA optionnelle sur l’appareil — conçue pour que vos informations ne quittent pas votre téléphone.',
+			'Médicaments, historique, allergies, alimentation, journal, cycle, grossesse, constantes et IA optionnelle sur l’appareil — conçue pour que vos informations ne quittent pas votre téléphone.',
 		items: [
 			{
 				icon: 'calendar',
@@ -78,6 +79,12 @@ export const fr: UI = {
 				title: 'Historique clinique',
 				description:
 					"Notes, rendez-vous, analyses avec OCR et alias appris. Résumé narratif optionnel avant le PDF ; chronologie unifiée.",
+			},
+			{
+				icon: 'leaf',
+				title: 'Allergies et alimentation',
+				description:
+					'Notez allergies, intolérances et préférences alimentaires. Scannez un produit pour l’ajouter et être averti en cas d’allergie. Uniquement informatif.',
 			},
 			{
 				icon: 'heart',
@@ -182,7 +189,7 @@ export const fr: UI = {
 		eyebrow: 'Captures',
 		title: "L'app telle que vous l'utilisez chaque jour",
 		description:
-			'Médicaments, historique clinique, journal, constantes, cycle et grossesse.',
+			'Médicaments, historique clinique, allergies, alimentation, journal, constantes, cycle et grossesse.',
 		gallery: [
 			{
 				id: 'historial',
@@ -228,6 +235,17 @@ export const fr: UI = {
 				id: 'familia',
 				title: 'Antécédents familiaux',
 				caption: 'Arbre familial avec les affections notées par parenté. Uniquement informatif.',
+			},
+			{
+				id: 'alergias',
+				title: 'Allergies et intolérances',
+				caption: 'Médicaments, environnement et aliments notés dans le dossier médical. Uniquement informatif.',
+			},
+			{
+				id: 'dieta',
+				title: 'Alimentation',
+				caption:
+					'Préférences et notes. Scannez un produit pour l’ajouter et être averti en cas d’allergie.',
 			},
 		],
 	},

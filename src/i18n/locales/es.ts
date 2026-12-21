@@ -45,6 +45,7 @@ export const es: UI = {
 			'CONTROL DE EMBARAZO',
 			'AVISOS CLÍNICOS ORIENTATIVOS',
 			'HÁBITOS Y DIETA',
+			'ALERGIAS',
 			'COMANDOS DE VOZ',
 			'WIDGETS ANDROID',
 			'PILLS TV',
@@ -59,7 +60,7 @@ export const es: UI = {
 		eyebrow: 'Funciones',
 		title: 'Todo lo que necesitas para cuidar tu salud',
 		description:
-			'Medicación, historial, diario, ciclo, embarazo, vitales e IA opcional en el dispositivo — pensada para que la información no salga de tu móvil.',
+			'Medicación, historial, alergias, dieta, diario, ciclo, embarazo, vitales e IA opcional en el dispositivo — pensada para que la información no salga de tu móvil.',
 		items: [
 			{
 				icon: 'calendar',
@@ -78,6 +79,12 @@ export const es: UI = {
 				title: 'Historial clínico',
 				description:
 					'Notas, citas, analíticas con OCR y aliases aprendidos. Resumen narrativo opcional antes del PDF; línea de tiempo unificada.',
+			},
+			{
+				icon: 'leaf',
+				title: 'Alergias y dieta',
+				description:
+					'Anota alergias e intolerancias y preferencias de dieta. Escanea un producto para añadirlo y recibir aviso si hay conflicto con una alergia. Solo informativo.',
 			},
 			{
 				icon: 'heart',
@@ -182,7 +189,7 @@ export const es: UI = {
 		eyebrow: 'Capturas',
 		title: 'La app, tal como la usas cada día',
 		description:
-			'Medicación, historial clínico, diario, vitales, ciclo y embarazo.',
+			'Medicación, historial clínico, alergias, dieta, diario, vitales, ciclo y embarazo.',
 		gallery: [
 			{
 				id: 'historial',
@@ -228,6 +235,17 @@ export const es: UI = {
 				id: 'familia',
 				title: 'Antecedentes familiares',
 				caption: 'Mapa familiar con condiciones anotadas por parentesco. Solo informativo.',
+			},
+			{
+				id: 'alergias',
+				title: 'Alergias e intolerancias',
+				caption: 'Fármacos, ambientales y alimentarias anotadas en el parte médico. Solo informativo.',
+			},
+			{
+				id: 'dieta',
+				title: 'Dieta',
+				caption:
+					'Preferencias y notas. Escanea un producto para añadirlo y avisa si hay conflicto con una alergia.',
 			},
 		],
 	},

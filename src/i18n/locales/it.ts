@@ -45,6 +45,7 @@ export const it: UI = {
 			'CONTROLLO GRAVIDANZA',
 			'AVVISI CLINICI ORIENTATIVI',
 			'ABITUDINI E DIETA',
+			'ALLERGIE',
 			'COMANDI VOCALI',
 			'WIDGET ANDROID',
 			'PILLS TV',
@@ -59,7 +60,7 @@ export const it: UI = {
 		eyebrow: 'Funzioni',
 		title: 'Tutto ciò che serve per la tua salute',
 		description:
-			'Farmaci, storico, diario, ciclo, gravidanza, costanti e IA opzionale sul dispositivo — pensata perché le informazioni non escano dal telefono.',
+			'Farmaci, storico, allergie, dieta, diario, ciclo, gravidanza, costanti e IA opzionale sul dispositivo — pensata perché le informazioni non escano dal telefono.',
 		items: [
 			{
 				icon: 'calendar',
@@ -78,6 +79,12 @@ export const it: UI = {
 				title: 'Storico clinico',
 				description:
 					'Note, appuntamenti, analisi con OCR e alias appresi. Riepilogo narrativo opzionale prima del PDF; timeline unificata.',
+			},
+			{
+				icon: 'leaf',
+				title: 'Allergie e dieta',
+				description:
+					'Annota allergie, intolleranze e preferenze di dieta. Scansiona un prodotto per aggiungerlo e ricevere un avviso in caso di allergia. Solo informativo.',
 			},
 			{
 				icon: 'heart',
@@ -182,7 +189,7 @@ export const it: UI = {
 		eyebrow: 'Screenshot',
 		title: "L'app come la usi ogni giorno",
 		description:
-			'Farmaci, storico clinico, diario, costanti, ciclo e gravidanza.',
+			'Farmaci, storico clinico, allergie, dieta, diario, costanti, ciclo e gravidanza.',
 		gallery: [
 			{
 				id: 'historial',
@@ -228,6 +235,17 @@ export const it: UI = {
 				id: 'familia',
 				title: 'Anamnesi familiare',
 				caption: 'Mappa familiare con condizioni annotate per parentela. Solo informativo.',
+			},
+			{
+				id: 'alergias',
+				title: 'Allergie e intolleranze',
+				caption: 'Farmaci, ambientali e alimentari annotate nella scheda medica. Solo informativo.',
+			},
+			{
+				id: 'dieta',
+				title: 'Dieta',
+				caption:
+					'Preferenze e note. Scansiona un prodotto per aggiungerlo e ricevere un avviso in caso di allergia.',
 			},
 		],
 	},

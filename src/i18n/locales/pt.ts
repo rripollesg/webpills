@@ -45,6 +45,7 @@ export const pt: UI = {
 			'CONTROLE DA GRAVIDEZ',
 			'AVISOS CLÍNICOS ORIENTATIVOS',
 			'HÁBITOS E DIETA',
+			'ALERGIAS',
 			'COMANDOS DE VOZ',
 			'WIDGETS ANDROID',
 			'PILLS TV',
@@ -59,7 +60,7 @@ export const pt: UI = {
 		eyebrow: 'Funções',
 		title: 'Tudo o que você precisa para cuidar da saúde',
 		description:
-			'Medicação, histórico, diário, ciclo, gravidez, sinais vitais e IA opcional no dispositivo — pensado para que as informações não saiam do seu celular.',
+			'Medicação, histórico, alergias, dieta, diário, ciclo, gravidez, sinais vitais e IA opcional no dispositivo — pensado para que as informações não saiam do seu celular.',
 		items: [
 			{
 				icon: 'calendar',
@@ -78,6 +79,12 @@ export const pt: UI = {
 				title: 'Histórico clínico',
 				description:
 					'Notas, consultas, exames com OCR e aliases aprendidos. Resumo narrativo opcional antes do PDF; linha do tempo unificada.',
+			},
+			{
+				icon: 'leaf',
+				title: 'Alergias e dieta',
+				description:
+					'Anote alergias, intolerâncias e preferências de dieta. Escaneie um produto para adicioná-lo e receber aviso em caso de alergia. Apenas informativo.',
 			},
 			{
 				icon: 'heart',
@@ -182,7 +189,7 @@ export const pt: UI = {
 		eyebrow: 'Capturas',
 		title: 'O app como você usa todo dia',
 		description:
-			'Medicação, histórico clínico, diário, sinais vitais, ciclo e gravidez.',
+			'Medicação, histórico clínico, alergias, dieta, diário, sinais vitais, ciclo e gravidez.',
 		gallery: [
 			{
 				id: 'historial',
@@ -228,6 +235,17 @@ export const pt: UI = {
 				id: 'familia',
 				title: 'Antecedentes familiares',
 				caption: 'Mapa familiar com condições anotadas por parentesco. Apenas informativo.',
+			},
+			{
+				id: 'alergias',
+				title: 'Alergias e intolerâncias',
+				caption: 'Medicamentos, ambientais e alimentares anotadas no prontuário. Apenas informativo.',
+			},
+			{
+				id: 'dieta',
+				title: 'Dieta',
+				caption:
+					'Preferências e notas. Escaneie um produto para adicioná-lo e receber aviso em caso de alergia.',
 			},
 		],
 	},

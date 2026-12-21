@@ -45,6 +45,7 @@ export const de: UI = {
 			'SCHWANGERSCHAFTSBEGLEITUNG',
 			'ORIENTIERENDE KLINISCHE HINWEISE',
 			'GEWOHNHEITEN & ERNÄHRUNG',
+			'ALLERGIEN',
 			'SPRACHBEFEHLE',
 			'ANDROID-WIDGETS',
 			'PILLS TV',
@@ -59,7 +60,7 @@ export const de: UI = {
 		eyebrow: 'Funktionen',
 		title: 'Alles, was Sie für Ihre Gesundheit brauchen',
 		description:
-			'Medikation, Historie, Tagebuch, Zyklus, Schwangerschaft, Vitalwerte und optionale KI auf dem Gerät — damit Ihre Daten Ihr Handy nicht verlassen.',
+			'Medikation, Historie, Allergien, Ernährung, Tagebuch, Zyklus, Schwangerschaft, Vitalwerte und optionale KI auf dem Gerät — damit Ihre Daten Ihr Handy nicht verlassen.',
 		items: [
 			{
 				icon: 'calendar',
@@ -78,6 +79,12 @@ export const de: UI = {
 				title: 'Klinische Historie',
 				description:
 					'Notizen, Termine, Laborberichte mit OCR und gelernten Aliasen. Optionale Zusammenfassung vor dem PDF; einheitliche Timeline.',
+			},
+			{
+				icon: 'leaf',
+				title: 'Allergien und Ernährung',
+				description:
+					'Allergien, Unverträglichkeiten und Ernährungsvorlieben erfassen. Produkt scannen, hinzufügen und bei Allergiekonflikt gewarnt werden. Nur informativ.',
 			},
 			{
 				icon: 'heart',
@@ -182,7 +189,7 @@ export const de: UI = {
 		eyebrow: 'Screenshots',
 		title: 'Die App, wie Sie sie täglich nutzen',
 		description:
-			'Medikation, klinische Historie, Tagebuch, Vitalwerte, Zyklus und Schwangerschaft.',
+			'Medikation, klinische Historie, Allergien, Ernährung, Tagebuch, Vitalwerte, Zyklus und Schwangerschaft.',
 		gallery: [
 			{
 				id: 'historial',
@@ -228,6 +235,17 @@ export const de: UI = {
 				id: 'familia',
 				title: 'Familiäre Vorbelastung',
 				caption: 'Familienkarte mit vermerkten Erkrankungen je Verwandtschaft. Nur informativ.',
+			},
+			{
+				id: 'alergias',
+				title: 'Allergien und Unverträglichkeiten',
+				caption: 'Arzneimittel-, Umwelt- und Lebensmittelallergien im Arztbericht. Nur informativ.',
+			},
+			{
+				id: 'dieta',
+				title: 'Ernährung',
+				caption:
+					'Vorlieben und Notizen. Produkt scannen, um es hinzuzufügen, und bei Allergiekonflikt gewarnt werden.',
 			},
 		],
 	},

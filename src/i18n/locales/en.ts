@@ -45,6 +45,7 @@ export const en: UI = {
 			'PREGNANCY TRACKING',
 			'INDICATIVE CLINICAL ALERTS',
 			'HABITS & DIET',
+			'ALLERGIES',
 			'VOICE COMMANDS',
 			'ANDROID WIDGETS',
 			'PILLS TV',
@@ -59,7 +60,7 @@ export const en: UI = {
 		eyebrow: 'Features',
 		title: 'Everything you need to look after your health',
 		description:
-			'Medication, history, diary, cycle, pregnancy, vitals and optional on-device AI — designed so your information stays on your phone.',
+			'Medication, history, allergies, diet, diary, cycle, pregnancy, vitals and optional on-device AI — designed so your information stays on your phone.',
 		items: [
 			{
 				icon: 'calendar',
@@ -78,6 +79,12 @@ export const en: UI = {
 				title: 'Clinical history',
 				description:
 					'Notes, appointments, lab reports with OCR and learned aliases. Optional narrative summary before the PDF; unified timeline.',
+			},
+			{
+				icon: 'leaf',
+				title: 'Allergies and diet',
+				description:
+					'Log allergies, intolerances and diet preferences. Scan a product to add it and get a warning if it conflicts with an allergy. Informational only.',
 			},
 			{
 				icon: 'heart',
@@ -182,7 +189,7 @@ export const en: UI = {
 		eyebrow: 'Screenshots',
 		title: 'The app as you use it every day',
 		description:
-			'Medication, clinical history, diary, vitals, cycle and pregnancy.',
+			'Medication, clinical history, allergies, diet, diary, vitals, cycle and pregnancy.',
 		gallery: [
 			{
 				id: 'historial',
@@ -228,6 +235,17 @@ export const en: UI = {
 				id: 'familia',
 				title: 'Family history',
 				caption: 'Family map with conditions noted by relative. Informational only.',
+			},
+			{
+				id: 'alergias',
+				title: 'Allergies and intolerances',
+				caption: 'Drug, environmental and food allergies noted in the medical record. Informational only.',
+			},
+			{
+				id: 'dieta',
+				title: 'Diet',
+				caption:
+					'Preferences and notes. Scan a product to add it and get a warning if it conflicts with an allergy.',
 			},
 		],
 	},
