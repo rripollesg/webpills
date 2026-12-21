@@ -36,7 +36,8 @@ npm run preview
 
 Assets en **GitHub Releases** (`apk-v2.0.0`), no en Vercel (límite 100 MB por archivo):
 
-- [pills.apk](https://github.com/rripollesg/webpills/releases/download/apk-v2.0.0/pills.apk)
+<!-- Demo: APK de Pills oculto hasta el lanzamiento. -->
+<!-- - [pills.apk](https://github.com/rripollesg/webpills/releases/download/apk-v2.0.0/pills.apk) -->
 - [pills-tv.apk](https://github.com/rripollesg/webpills/releases/download/apk-v2.0.0/pills-tv.apk)
 - [gemma3-270m-it-q8.litertlm](https://github.com/rripollesg/webpills/releases/download/apk-v2.0.0/gemma3-270m-it-q8.litertlm)
 - [Qwen2.5-1.5B-Instruct_multi-prefill-seq_q8_ekv4096.litertlm](https://github.com/rripollesg/webpills/releases/download/apk-v2.0.0/Qwen2.5-1.5B-Instruct_multi-prefill-seq_q8_ekv4096.litertlm)
