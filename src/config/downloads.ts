@@ -9,9 +9,7 @@ export const storeUrls = {
  * No van en Vercel: el límite de archivo es 100 MB.
  */
 export const apkDownloads = {
-	// Demo: APK de Pills oculto hasta el lanzamiento.
-	// pills: 'https://github.com/rripollesg/webpills/releases/download/apk-v2.0.0/pills.apk',
-	pills: '',
+	pills: 'https://github.com/rripollesg/webpills/releases/download/apk-v2.0.0/pills.apk',
 	pillsTv: 'https://github.com/rripollesg/webpills/releases/download/apk-v2.0.0/pills-tv.apk',
 } as const;
 
