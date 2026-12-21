@@ -4,10 +4,10 @@ export const en: UI = {
 	meta: {
 		title: 'Pills — Your health, encrypted in your pocket',
 		description:
-			'Medication reminders, clinical history, body-map diary, menstrual cycle and vitals with sleep and wearables. CGM glucose and 6-country scan. Data stays encrypted on your device.',
+			'Medication reminders, clinical history, body-map diary, cycle and pregnancy, vitals with CGM and sleep, indicative clinical alerts and optional offline AI. 6-country scan. Data stays encrypted on your device.',
 		keywords:
-			'Pills, medication reminder, pill tracker, clinical history, health diary, menstrual cycle, vitals, privacy, encryption, Android, iOS',
-		copyright: '© Serefor · Pills 2025',
+			'Pills, medication reminder, pill tracker, clinical history, health diary, menstrual cycle, pregnancy, vitals, offline AI, privacy, encryption, Android, iOS',
+		copyright: '© Serefor · Pills 2026',
 	},
 	nav: {
 		features: 'Features',
@@ -26,14 +26,14 @@ export const en: UI = {
 		titleBefore: 'Your medication and your health,',
 		titleAccent: 'encrypted in your pocket',
 		description:
-			'Pills remembers every dose, stores your clinical history, body-map diary and cycle. Vital signs you can add, CGM glucose and 6-country scan — all encrypted on your device.',
+			'Pills remembers every dose and stores your clinical history, diary, cycle and pregnancy. CGM, sleep, indicative clinical alerts and optional offline AI — all encrypted on your device.',
 		ctaPrimary: 'Download Pills',
 		ctaSecondary: 'See all features',
 	},
 	stats: {
 		items: [
 			{ value: 'TV', label: 'Alerts & Pills TV' },
-			{ value: '7', label: 'Interface languages' },
+			{ value: '8', label: 'Interface languages' },
 			{ value: '6+', label: 'Addable vitals' },
 			{ value: 'AES-256', label: 'Encrypted backups' },
 		],
@@ -41,6 +41,10 @@ export const en: UI = {
 			'CGM GLUCOSE AUTO-SYNC',
 			'SLEEP & WEARABLES',
 			'LAB OCR',
+			'OPTIONAL OFFLINE AI',
+			'PREGNANCY TRACKING',
+			'INDICATIVE CLINICAL ALERTS',
+			'HABITS & DIET',
 			'VOICE COMMANDS',
 			'ANDROID WIDGETS',
 			'PILLS TV',
@@ -55,7 +59,7 @@ export const en: UI = {
 		eyebrow: 'Features',
 		title: 'Everything you need to look after your health',
 		description:
-			'One app for medication, clinical history, diary, cycle, vitals and sleep — designed so your information never leaves your device.',
+			'Medication, history, diary, cycle, pregnancy, vitals and optional on-device AI — designed so your information stays on your phone.',
 		items: [
 			{
 				icon: 'calendar',
@@ -73,25 +77,43 @@ export const en: UI = {
 				icon: 'clipboard',
 				title: 'Clinical history',
 				description:
-					'Notes, appointments, care team and lab reports with OCR. Unified timeline, read-only to preserve context.',
+					'Notes, appointments, lab reports with OCR and learned aliases. Optional narrative summary before the PDF; unified timeline.',
 			},
 			{
 				icon: 'heart',
 				title: 'Vitals & sleep',
 				description:
-					'Blood pressure, CGM auto-sync glucose, sleep and resting HR from wearables (Health Connect), BMI, temperature and SpO₂.',
+					'Blood pressure, CGM auto-sync glucose, sleep and resting HR (Health Connect), charts with reference lines and BMI, temperature and SpO₂.',
 			},
 			{
 				icon: 'droplet',
 				title: 'Menstrual cycle',
 				description:
-					'Calendar, daily flow, period prediction and fertile window. Link your oral contraceptive to tracking.',
+					'Calendar, daily flow, pregnancy test and more reliable prediction when your cycle is stable. Dedicated PDF free.',
+			},
+			{
+				icon: 'baby',
+				title: 'Pregnancy tracking',
+				description:
+					'Trimester hub: measurements, diaries, contractions and prenatal guide. Dedicated PDF report free.',
 			},
 			{
 				icon: 'body',
 				title: 'Body-map diary',
 				description:
-					'Mark zones, VAS intensity 0–10 and local ICD-10 guidance. All computed offline on your device.',
+					'Mark zones, VAS intensity 0–10 and local ICD-10 guidance (including pelvis ↔ cycle). All offline on your device.',
+			},
+			{
+				icon: 'spark',
+				title: 'Optional offline AI',
+				description:
+					'Download a model onto your device for tips, visit questions, clear dosing wording and a short chat. Only when you tap; no cloud.',
+			},
+			{
+				icon: 'alert',
+				title: 'Indicative clinical alerts',
+				description:
+					'Educational banners based on profile × medication, vitals or labs (allergy, pregnancy×NSAIDs, hypertension, diabetes, kidney…). They do not diagnose.',
 			},
 			{
 				icon: 'mic',
@@ -103,7 +125,7 @@ export const en: UI = {
 				icon: 'users',
 				title: 'Multi-profile',
 				description:
-					'Several people on the same device, each with isolated medication, diary and cycle data.',
+					'Several people on the same device. Conditions, allergies, habits and diet notes per profile.',
 			},
 			{
 				icon: 'tv',
@@ -137,21 +159,21 @@ export const en: UI = {
 			},
 		},
 		cycle: {
-			eyebrow: 'Menstrual cycle',
-			title: 'Calendar, analysis and cycle prediction',
+			eyebrow: 'Cycle & pregnancy',
+			title: 'Cycle, stable prediction and pregnancy tracking',
 			description:
-				'Log flow and symptoms daily, view phases on the monthly calendar and get alerts for next period and estimated fertile window.',
+				'Log flow, symptoms and pregnancy test. When your cycle is stable, prediction uses your average. Turn on the pregnancy hub with trimester guidance and a dedicated PDF.',
 			bullets: [
-				'Regularity analysis (NORMAL / ABNORMAL) with chart',
-				'Editable period history without losing symptoms',
-				'Dedicated cycle PDF report',
-				'Does not replace contraception or diagnosis',
+				'Pregnancy test in the daily log (positive → prenatal guide)',
+				'Prediction based on your history average when the cycle is stable',
+				'Free PDF for cycle or pregnancy follow-up',
+				'Indicative only: does not replace contraception or obstetric advice',
 			],
 			mock: {
 				phaseLabel: 'Current phase',
 				phase: 'Follicular / luteal',
 				ovulation: 'Ovulation in 3 days',
-				nextPeriod: 'Next period in 17 days',
+				nextPeriod: 'Next period in 17 days (stable cycle)',
 				button: 'Mark period end today',
 			},
 		},
@@ -160,7 +182,7 @@ export const en: UI = {
 		eyebrow: 'Screenshots',
 		title: 'The app as you use it every day',
 		description:
-			'Medication, clinical history, diary, vitals with sleep and cycle.',
+			'Medication, clinical history, diary, vitals, cycle and pregnancy.',
 		gallery: [
 			{
 				id: 'historial',
@@ -195,12 +217,17 @@ export const en: UI = {
 			{
 				id: 'ciclo-registro',
 				title: 'Cycle log',
-				caption: 'Daily flow, symptoms and vaginal discharge with quick chips.',
+				caption: 'Daily flow, symptoms, pregnancy test and quick chips.',
 			},
 			{
 				id: 'perfil',
 				title: 'Profile & settings',
-				caption: 'Multi-profile, biometric lock and preferences.',
+				caption: 'Multi-profile, habits, diet, optional offline AI and biometric lock.',
+			},
+			{
+				id: 'familia',
+				title: 'Family history',
+				caption: 'Family map with conditions noted by relative. Informational only.',
 			},
 		],
 	},
@@ -270,6 +297,7 @@ export const en: UI = {
 		points: [
 			'Master key in Keychain / Keystore with HKDF-SHA256 derivation',
 			'Attachments (PDFs, lab reports) encrypted on device',
+			'Optional offline AI: the model is downloaded and runs only on your phone',
 			'Lock with PIN, pattern or biometrics',
 			'Local .pillsbak backups with PBKDF2 + AES-256-GCM',
 			'No FCM or symptom analytics by default',
@@ -286,10 +314,12 @@ export const en: UI = {
 			period: 'forever',
 			cta: 'Download free',
 			features: [
-				'Up to 3 medications',
+				'Up to 2 profiles',
+				'Up to 5 medications',
 				'30-day clinical history',
 				'Up to 5 one-off appointments',
 				'Up to 3 lab reports',
+				'Free cycle and pregnancy PDF',
 			],
 		},
 		paid: {
@@ -298,10 +328,10 @@ export const en: UI = {
 			period: 'App Store / Google Play',
 			cta: 'Try Premium',
 			features: [
-				'Unlimited medications',
+				'Unlimited profiles and medications',
 				'Full clinical history',
 				'Unlimited appointments and reports',
-				'PDF export for vitals, history and cycle',
+				'PDF export for vitals and full history',
 				"Today's schedule widget",
 			],
 		},
@@ -321,9 +351,19 @@ export const en: UI = {
 					'No. It is an informational tool to organise and observe your data. It does not replace medical, pharmacy or professional diagnosis advice.',
 			},
 			{
+				question: 'What are indicative clinical alerts?',
+				answer:
+					'They are educational banners that cross-check your profile (allergies, conditions, pregnancy) with medication, vitals or lab reports. They include a disclaimer and do not diagnose or replace professional judgement.',
+			},
+			{
+				question: 'Is offline AI mandatory?',
+				answer:
+					'No. It is optional: you can download a model onto your device for tips, visit questions or a short chat. Inference is local and only runs when you tap; without a model, the app works the same.',
+			},
+			{
 				question: 'Can I use it for several people?',
 				answer:
-					'Yes. Profiles let several people — for example a family or caregiver — keep their data isolated on the same device.',
+					'Yes. Profiles let several people — for example a family or caregiver — keep their data isolated on the same device (free up to 2; more with Premium).',
 			},
 			{
 				question: 'Which devices does it work on?',
@@ -351,7 +391,7 @@ export const en: UI = {
 	cta: {
 		title: 'Start managing your medication today',
 		description:
-			'Download Pills and keep your dose calendar, health diary and menstrual cycle at hand — encrypted on your device.',
+			'Download Pills and keep your dose calendar, diary, cycle and pregnancy at hand — encrypted on your device.',
 		availableOn: 'Get it on',
 		appStore: 'App Store',
 		googlePlay: 'Google Play',

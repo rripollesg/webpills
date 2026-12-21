@@ -166,4 +166,5 @@ export const screenshotFiles: Record<string, string> = {
 	'ciclo-registro': '/screenshots/pills-registro-ciclo-dia.webp',
 	'ciclo-informe': '/screenshots/pills-informe-ciclo-v2.webp',
 	perfil: '/screenshots/pills-perfil.webp',
+	familia: '/screenshots/pills-familia.webp',
 };

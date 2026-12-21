@@ -5,12 +5,19 @@ export const storeUrls = {
 } as const;
 
 /**
- * APK directos (GitHub Releases).
- * No van en Vercel: el límite de archivo es 100 MB y pills.apk supera ese tamaño.
+ * APK y modelos (GitHub Releases).
+ * No van en Vercel: el límite de archivo es 100 MB.
  */
 export const apkDownloads = {
 	pills: 'https://github.com/rripollesg/webpills/releases/download/apk-v2.0.0/pills.apk',
 	pillsTv: 'https://github.com/rripollesg/webpills/releases/download/apk-v2.0.0/pills-tv.apk',
+} as const;
+
+/** Modelos on-device para la app (LiteRT). */
+export const modelDownloads = {
+	gemma3_270m: 'https://github.com/rripollesg/webpills/releases/download/apk-v2.0.0/gemma3-270m-it-q8.litertlm',
+	qwen25_1_5b:
+		'https://github.com/rripollesg/webpills/releases/download/apk-v2.0.0/Qwen2.5-1.5B-Instruct_multi-prefill-seq_q8_ekv4096.litertlm',
 } as const;
 
 export function storeHref(url: string, fallback = '#descargar'): string {

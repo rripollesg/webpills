@@ -21,11 +21,27 @@ const icons: Record<string, string> = {
 	users:
 		'<circle cx="9" cy="8" r="3"/><path d="M3.8 19c0-2.8 2.3-5 5.2-5s5.2 2.2 5.2 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c2.4.3 4.3 2.2 4.3 4.8"/>',
 	tv: '<rect x="3.5" y="5.5" width="17" height="11.5" rx="2"/><path d="M9 20h6M12 17v3"/>',
+	spark:
+		'<path d="M12 3.5 13.6 9.2 19.5 10.5 13.6 11.8 12 17.5 10.4 11.8 4.5 10.5 10.4 9.2 12 3.5Z"/><path d="M18.5 15.5 19.2 17.8 21.5 18.5 19.2 19.2 18.5 21.5 17.8 19.2 15.5 18.5 17.8 17.8 18.5 15.5Z"/>',
+	baby: '<circle cx="12" cy="8" r="3.2"/><path d="M7.5 20c0-3.2 2-5.5 4.5-5.5s4.5 2.3 4.5 5.5"/><path d="M8.2 12.2c-1.4.6-2.4 1.8-2.7 3.3M15.8 12.2c1.4.6 2.4 1.8 2.7 3.3"/>',
+	alert:
+		'<path d="M12 4.5 20.5 19H3.5L12 4.5Z"/><path d="M12 10v4.5M12 17.2h.01"/>',
 };
 
 const iconTones: Record<
 	string,
-	'teal' | 'purple' | 'blue' | 'coral' | 'pink' | 'amber' | 'green' | 'indigo' | 'sky'
+	| 'teal'
+	| 'purple'
+	| 'blue'
+	| 'coral'
+	| 'pink'
+	| 'amber'
+	| 'green'
+	| 'indigo'
+	| 'sky'
+	| 'violet'
+	| 'rose'
+	| 'orange'
 > = {
 	calendar: 'teal',
 	scan: 'purple',
@@ -36,6 +52,9 @@ const iconTones: Record<
 	mic: 'green',
 	users: 'indigo',
 	tv: 'sky',
+	spark: 'violet',
+	baby: 'rose',
+	alert: 'orange',
 };
 ---
 
@@ -166,6 +185,21 @@ const iconTones: Record<
 	.icon.tone-sky {
 		background: #e0f2fe;
 		color: #0284c7;
+	}
+
+	.icon.tone-violet {
+		background: #ede9fe;
+		color: #6d28d9;
+	}
+
+	.icon.tone-rose {
+		background: #ffe4e6;
+		color: #e11d48;
+	}
+
+	.icon.tone-orange {
+		background: #ffedd5;
+		color: #c2410c;
 	}
 
 	.card h3 {

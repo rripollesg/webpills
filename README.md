@@ -32,14 +32,16 @@ npm run build
 npm run preview
 ```
 
-## Descargas APK
+## Descargas APK y modelo
 
-Los APK de instalación directa están en **GitHub Releases** (`apk-v2.0.0`), no en Vercel (límite 100 MB por archivo):
+Assets en **GitHub Releases** (`apk-v2.0.0`), no en Vercel (límite 100 MB por archivo):
 
 - [pills.apk](https://github.com/rripollesg/webpills/releases/download/apk-v2.0.0/pills.apk)
 - [pills-tv.apk](https://github.com/rripollesg/webpills/releases/download/apk-v2.0.0/pills-tv.apk)
+- [gemma3-270m-it-q8.litertlm](https://github.com/rripollesg/webpills/releases/download/apk-v2.0.0/gemma3-270m-it-q8.litertlm)
+- [Qwen2.5-1.5B-Instruct_multi-prefill-seq_q8_ekv4096.litertlm](https://github.com/rripollesg/webpills/releases/download/apk-v2.0.0/Qwen2.5-1.5B-Instruct_multi-prefill-seq_q8_ekv4096.litertlm)
 
-URLs configuradas en `src/config/downloads.ts`. También puedes dejar copias locales en `public/downloads/` (Git LFS) para el VPS/rollback.
+URLs en `src/config/downloads.ts`. Copias locales opcionales en `public/downloads/` (Git LFS) para VPS/rollback.
 
 ## Estructura principal
 
