@@ -46,6 +46,8 @@ export const en: UI = {
 			'INDICATIVE CLINICAL ALERTS',
 			'HABITS & DIET',
 			'ALLERGIES',
+			'ONCOLOGY',
+			'FHIR HOSPITAL STANDARD',
 			'VOICE COMMANDS',
 			'ANDROID WIDGETS',
 			'PILLS TV',
@@ -60,7 +62,7 @@ export const en: UI = {
 		eyebrow: 'Features',
 		title: 'Everything you need to look after your health',
 		description:
-			'Medication, history, allergies, diet, diary, cycle, pregnancy, vitals and optional on-device AI — designed so your information stays on your phone.',
+			'Medication, history, oncology, allergies, diet, diary, cycle, pregnancy, vitals, FHIR demo for hospitals and optional on-device AI — designed so your information stays on your phone.',
 		items: [
 			{
 				icon: 'calendar',
@@ -79,6 +81,12 @@ export const en: UI = {
 				title: 'Clinical history',
 				description:
 					'Notes, appointments, lab reports with OCR and learned aliases. Optional narrative summary before the PDF; unified timeline.',
+			},
+			{
+				icon: 'oncology',
+				title: 'Oncology',
+				description:
+					'Diagnoses with oncology fields, stage I–IV and free-text detail. Status changes create events in the history and PDF. Informational only.',
 			},
 			{
 				icon: 'leaf',
@@ -114,13 +122,19 @@ export const en: UI = {
 				icon: 'spark',
 				title: 'Optional offline AI',
 				description:
-					'Download a model onto your device for tips, visit questions, clear dosing wording and a short chat. Only when you tap; no cloud.',
+					'Download a model onto your device for tips, visit questions and clear dosing wording. Only when you tap; no cloud.',
 			},
 			{
 				icon: 'alert',
 				title: 'Indicative clinical alerts',
 				description:
 					'Educational banners based on profile × medication, vitals or labs (allergy, pregnancy×NSAIDs, hypertension, diabetes, kidney…). They do not diagnose.',
+			},
+			{
+				icon: 'fhir',
+				title: 'FHIR demo for hospitals',
+				description:
+					'FHIR is the clinical data-exchange standard hospitals use. Local IPS/EPS demo (read-only R4 JSON) so hospitals and clinical IT can evaluate interoperability. Not a patient feature and not a national health record.',
 			},
 			{
 				icon: 'mic',
@@ -189,7 +203,7 @@ export const en: UI = {
 		eyebrow: 'Screenshots',
 		title: 'The app as you use it every day',
 		description:
-			'Medication, clinical history, allergies, diet, diary, vitals, cycle and pregnancy.',
+			'Medication, clinical history, oncology, allergies, diet, diary, vitals, cycle, pregnancy and FHIR demo for hospitals.',
 		gallery: [
 			{
 				id: 'historial',
@@ -316,6 +330,7 @@ export const en: UI = {
 			'Master key in Keychain / Keystore with HKDF-SHA256 derivation',
 			'Attachments (PDFs, lab reports) encrypted on device',
 			'Optional offline AI: the model is downloaded and runs only on your phone',
+			'Local FHIR demo (hospital IPS/EPS standard): does not sync with hospitals or national records',
 			'Lock with PIN, pattern or biometrics',
 			'Local .pillsbak backups with PBKDF2 + AES-256-GCM',
 			'No FCM or symptom analytics by default',
@@ -376,7 +391,12 @@ export const en: UI = {
 			{
 				question: 'Is offline AI mandatory?',
 				answer:
-					'No. It is optional: you can download a model onto your device for tips, visit questions or a short chat. Inference is local and only runs when you tap; without a model, the app works the same.',
+					'No. It is optional: you can download a model onto your device for tips, visit questions or clear dosing wording. Inference is local and only runs when you tap; without a model, the app works the same.',
+			},
+			{
+				question: 'What is the FHIR demo?',
+				answer:
+					'FHIR is the international standard for exchanging clinical data between hospital systems. This demo builds on-device a read-only R4 JSON (IPS/EPS Patient Summary) so hospitals and clinical IT can see the format. It is not meant as a patient feature, is not a national health summary, and does not import or sync with a hospital.',
 			},
 			{
 				question: 'Can I use it for several people?',

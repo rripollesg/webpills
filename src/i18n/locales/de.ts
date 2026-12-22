@@ -46,6 +46,8 @@ export const de: UI = {
 			'ORIENTIERENDE KLINISCHE HINWEISE',
 			'GEWOHNHEITEN & ERNÄHRUNG',
 			'ALLERGIEN',
+			'ONKOLOGIE',
+			'FHIR KRANKENHAUSSTANDARD',
 			'SPRACHBEFEHLE',
 			'ANDROID-WIDGETS',
 			'PILLS TV',
@@ -60,7 +62,7 @@ export const de: UI = {
 		eyebrow: 'Funktionen',
 		title: 'Alles, was Sie für Ihre Gesundheit brauchen',
 		description:
-			'Medikation, Historie, Allergien, Ernährung, Tagebuch, Zyklus, Schwangerschaft, Vitalwerte und optionale KI auf dem Gerät — damit Ihre Daten Ihr Handy nicht verlassen.',
+			'Medikation, Historie, Onkologie, Allergien, Ernährung, Tagebuch, Zyklus, Schwangerschaft, Vitalwerte, FHIR-Demo für Krankenhäuser und optionale KI auf dem Gerät — damit Ihre Daten Ihr Handy nicht verlassen.',
 		items: [
 			{
 				icon: 'calendar',
@@ -79,6 +81,12 @@ export const de: UI = {
 				title: 'Klinische Historie',
 				description:
 					'Notizen, Termine, Laborberichte mit OCR und gelernten Aliasen. Optionale Zusammenfassung vor dem PDF; einheitliche Timeline.',
+			},
+			{
+				icon: 'oncology',
+				title: 'Onkologie',
+				description:
+					'Diagnosen mit onkologischen Feldern, Stadium I–IV und Freitext. Statusänderungen erzeugen Ereignisse in Historie und PDF. Nur informativ.',
 			},
 			{
 				icon: 'leaf',
@@ -114,13 +122,19 @@ export const de: UI = {
 				icon: 'spark',
 				title: 'Optionale Offline-KI',
 				description:
-					'Laden Sie ein Modell auf Ihr Gerät für Tipps, Fragen für den Arztbesuch, verständliche Dosierungshinweise und einen kurzen Chat. Nur auf Tipp; keine Cloud.',
+					'Laden Sie ein Modell auf Ihr Gerät für Tipps, Fragen für den Arztbesuch und verständliche Dosierungshinweise. Nur auf Tipp; keine Cloud.',
 			},
 			{
 				icon: 'alert',
 				title: 'Orientierende klinische Hinweise',
 				description:
 					'Lehrreiche Banner je nach Profil × Medikation, Vitalwerten oder Laborwerten (Allergie, Schwangerschaft×NSAR, Hypertonie, Diabetes, Niere…). Sie stellen keine Diagnose.',
+			},
+			{
+				icon: 'fhir',
+				title: 'FHIR-Demo für Krankenhäuser',
+				description:
+					'FHIR ist der klinische Datenaustausch-Standard der Krankenhäuser. Lokale IPS/EPS-Demo (schreibgeschütztes R4-JSON), damit Kliniken und klinische IT Interoperabilität bewerten können. Keine Patientenfunktion und keine nationale Gesundheitsakte.',
 			},
 			{
 				icon: 'mic',
@@ -189,7 +203,7 @@ export const de: UI = {
 		eyebrow: 'Screenshots',
 		title: 'Die App, wie Sie sie täglich nutzen',
 		description:
-			'Medikation, klinische Historie, Allergien, Ernährung, Tagebuch, Vitalwerte, Zyklus und Schwangerschaft.',
+			'Medikation, klinische Historie, Onkologie, Allergien, Ernährung, Tagebuch, Vitalwerte, Zyklus, Schwangerschaft und FHIR-Demo für Krankenhäuser.',
 		gallery: [
 			{
 				id: 'historial',
@@ -316,6 +330,7 @@ export const de: UI = {
 			'Master-Schlüssel in Keychain / Keystore mit HKDF-SHA256-Ableitung',
 			'Anhänge (PDFs, Laborberichte) auf dem Gerät verschlüsselt',
 			'Optionale Offline-KI: Das Modell wird heruntergeladen und läuft nur auf Ihrem Handy',
+			'Lokale FHIR-Demo (Krankenhausstandard IPS/EPS): synchronisiert nicht mit Krankenhäusern oder nationalen Akten',
 			'Sperre mit PIN, Muster oder Biometrie',
 			'Lokale .pillsbak-Backups mit PBKDF2 + AES-256-GCM',
 			'Kein FCM und keine Symptom-Analytics standardmäßig',
@@ -376,7 +391,12 @@ export const de: UI = {
 			{
 				question: 'Ist die Offline-KI verpflichtend?',
 				answer:
-					'Nein. Sie ist optional: Sie können ein Modell auf Ihr Gerät laden für Tipps, Fragen für den Arztbesuch oder einen kurzen Chat. Die Berechnung erfolgt lokal und nur, wenn Sie tippen; ohne Modell funktioniert die App genauso.',
+					'Nein. Sie ist optional: Sie können ein Modell auf Ihr Gerät laden für Tipps, Fragen für den Arztbesuch oder verständliche Dosierungshinweise. Die Berechnung erfolgt lokal und nur, wenn Sie tippen; ohne Modell funktioniert die App genauso.',
+			},
+			{
+				question: 'Was ist die FHIR-Demo?',
+				answer:
+					'FHIR ist der internationale Standard für den Austausch klinischer Daten zwischen Krankenhaussystemen. Diese Demo erzeugt auf dem Gerät ein schreibgeschütztes R4-JSON (Patient Summary IPS/EPS), damit Krankenhäuser und klinische IT das Format sehen. Sie ist keine Patientenfunktion, keine nationale Gesundheitsakte und importiert oder synchronisiert nicht mit einem Krankenhaus.',
 			},
 			{
 				question: 'Kann ich es für mehrere Personen nutzen?',

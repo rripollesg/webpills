@@ -46,6 +46,8 @@ export const fr: UI = {
 			'ALERTES CLINIQUES INDICATIVES',
 			'HABITUDES ET ALIMENTATION',
 			'ALLERGIES',
+			'ONCOLOGIE',
+			'FHIR STANDARD HOSPITALIER',
 			'COMMANDES VOCALES',
 			'WIDGETS ANDROID',
 			'PILLS TV',
@@ -60,7 +62,7 @@ export const fr: UI = {
 		eyebrow: 'Fonctions',
 		title: "Tout ce qu'il faut pour prendre soin de votre santé",
 		description:
-			'Médicaments, historique, allergies, alimentation, journal, cycle, grossesse, constantes et IA optionnelle sur l’appareil — conçue pour que vos informations ne quittent pas votre téléphone.',
+			'Médicaments, historique, oncologie, allergies, alimentation, journal, cycle, grossesse, constantes, démo FHIR pour hôpitaux et IA optionnelle sur l’appareil — conçue pour que vos informations ne quittent pas votre téléphone.',
 		items: [
 			{
 				icon: 'calendar',
@@ -79,6 +81,12 @@ export const fr: UI = {
 				title: 'Historique clinique',
 				description:
 					"Notes, rendez-vous, analyses avec OCR et alias appris. Résumé narratif optionnel avant le PDF ; chronologie unifiée.",
+			},
+			{
+				icon: 'oncology',
+				title: 'Oncologie',
+				description:
+					'Diagnostics avec champs oncologiques, stade I–IV et détail libre. Les changements de statut créent des événements dans l’historique et le PDF. Uniquement informatif.',
 			},
 			{
 				icon: 'leaf',
@@ -114,13 +122,19 @@ export const fr: UI = {
 				icon: 'spark',
 				title: 'IA hors ligne optionnelle',
 				description:
-					"Téléchargez un modèle sur l'appareil pour des conseils, des questions de consultation, une posologie claire et un court chat. Uniquement sur appui ; sans cloud.",
+					"Téléchargez un modèle sur l'appareil pour des conseils, des questions de consultation et une posologie claire. Uniquement sur appui ; sans cloud.",
 			},
 			{
 				icon: 'alert',
 				title: 'Alertes cliniques indicatives',
 				description:
 					'Bandeaux éducatifs selon profil × médicaments, constantes ou analyses (allergie, grossesse×AINS, HTA, diabète, rénal…). Ils ne posent pas de diagnostic.',
+			},
+			{
+				icon: 'fhir',
+				title: 'Démo FHIR pour hôpitaux',
+				description:
+					'FHIR est le standard d’échange clinique utilisé par les hôpitaux. Démo locale IPS/EPS (JSON R4 en lecture seule) pour que les établissements et l’IT clinique évaluent l’interopérabilité. Ce n’est pas une fonction patient ni un dossier de santé national.',
 			},
 			{
 				icon: 'mic',
@@ -189,7 +203,7 @@ export const fr: UI = {
 		eyebrow: 'Captures',
 		title: "L'app telle que vous l'utilisez chaque jour",
 		description:
-			'Médicaments, historique clinique, allergies, alimentation, journal, constantes, cycle et grossesse.',
+			'Médicaments, historique clinique, oncologie, allergies, alimentation, journal, constantes, cycle, grossesse et démo FHIR pour hôpitaux.',
 		gallery: [
 			{
 				id: 'historial',
@@ -316,6 +330,7 @@ export const fr: UI = {
 			'Clé maître dans Keychain / Keystore avec dérivation HKDF-SHA256',
 			"Pièces jointes (PDF, analyses) chiffrées sur l'appareil",
 			'IA hors ligne optionnelle : le modèle est téléchargé et ne tourne que sur votre téléphone',
+			'Démo FHIR locale (standard hospitalier IPS/EPS) : ne synchronise pas avec les hôpitaux ni un dossier national',
 			'Verrouillage par code PIN, schéma ou biométrie',
 			'Sauvegardes locales .pillsbak avec PBKDF2 + AES-256-GCM',
 			"Pas de FCM ni d'analytics de symptômes par défaut",
@@ -376,7 +391,12 @@ export const fr: UI = {
 			{
 				question: "L'IA hors ligne est-elle obligatoire ?",
 				answer:
-					"Non. Elle est optionnelle : vous pouvez télécharger un modèle sur l'appareil pour des conseils, des questions de consultation ou un court chat. L'inférence est locale et n'a lieu que lorsque vous appuyez ; sans modèle, l'app fonctionne de la même façon.",
+					"Non. Elle est optionnelle : vous pouvez télécharger un modèle sur l'appareil pour des conseils, des questions de consultation ou une posologie claire. L'inférence est locale et n'a lieu que lorsque vous appuyez ; sans modèle, l'app fonctionne de la même façon.",
+			},
+			{
+				question: "Qu'est-ce que la démo FHIR ?",
+				answer:
+					"FHIR est le standard international d'échange de données cliniques entre systèmes hospitaliers. Cette démo génère sur l'appareil un JSON R4 en lecture seule (Patient Summary IPS/EPS) pour que les hôpitaux et l'IT clinique voient le format. Ce n'est pas une fonction destinée aux patients, ce n'est pas un résumé de santé national, et elle n'importe ni ne synchronise avec un hôpital.",
 			},
 			{
 				question: "Puis-je l'utiliser pour plusieurs personnes ?",

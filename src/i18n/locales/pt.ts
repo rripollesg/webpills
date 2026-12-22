@@ -46,6 +46,8 @@ export const pt: UI = {
 			'AVISOS CLÍNICOS ORIENTATIVOS',
 			'HÁBITOS E DIETA',
 			'ALERGIAS',
+			'ONCOLOGIA',
+			'FHIR PADRÃO HOSPITALAR',
 			'COMANDOS DE VOZ',
 			'WIDGETS ANDROID',
 			'PILLS TV',
@@ -60,7 +62,7 @@ export const pt: UI = {
 		eyebrow: 'Funções',
 		title: 'Tudo o que você precisa para cuidar da saúde',
 		description:
-			'Medicação, histórico, alergias, dieta, diário, ciclo, gravidez, sinais vitais e IA opcional no dispositivo — pensado para que as informações não saiam do seu celular.',
+			'Medicação, histórico, oncologia, alergias, dieta, diário, ciclo, gravidez, sinais vitais, demo FHIR para hospitais e IA opcional no dispositivo — pensado para que as informações não saiam do seu celular.',
 		items: [
 			{
 				icon: 'calendar',
@@ -79,6 +81,12 @@ export const pt: UI = {
 				title: 'Histórico clínico',
 				description:
 					'Notas, consultas, exames com OCR e aliases aprendidos. Resumo narrativo opcional antes do PDF; linha do tempo unificada.',
+			},
+			{
+				icon: 'oncology',
+				title: 'Oncologia',
+				description:
+					'Diagnósticos com campos oncológicos, estágio I–IV e detalhe livre. Mudanças de status criam eventos no histórico e no PDF. Apenas informativo.',
 			},
 			{
 				icon: 'leaf',
@@ -114,13 +122,19 @@ export const pt: UI = {
 				icon: 'spark',
 				title: 'IA offline opcional',
 				description:
-					'Baixe um modelo no dispositivo para dicas, perguntas para a consulta, posologia clara e chat curto. Só ao tocar; sem nuvem.',
+					'Baixe um modelo no dispositivo para dicas, perguntas para a consulta e posologia clara. Só ao tocar; sem nuvem.',
 			},
 			{
 				icon: 'alert',
 				title: 'Avisos clínicos orientativos',
 				description:
 					'Banners educativos conforme perfil × medicação, sinais vitais ou exames (alergia, gravidez×AINE, hipertensão, diabetes, renal…). Não diagnosticam.',
+			},
+			{
+				icon: 'fhir',
+				title: 'Demo FHIR para hospitais',
+				description:
+					'FHIR é o padrão de troca clínica usado pelos hospitais. Demo local IPS/EPS (JSON R4 somente leitura) para que centros e TI clínica avaliem interoperabilidade. Não é uma função para pacientes nem um prontuário nacional.',
 			},
 			{
 				icon: 'mic',
@@ -189,7 +203,7 @@ export const pt: UI = {
 		eyebrow: 'Capturas',
 		title: 'O app como você usa todo dia',
 		description:
-			'Medicação, histórico clínico, alergias, dieta, diário, sinais vitais, ciclo e gravidez.',
+			'Medicação, histórico clínico, oncologia, alergias, dieta, diário, sinais vitais, ciclo, gravidez e demo FHIR para hospitais.',
 		gallery: [
 			{
 				id: 'historial',
@@ -316,6 +330,7 @@ export const pt: UI = {
 			'Chave mestra no Keychain / Keystore com derivação HKDF-SHA256',
 			'Anexos (PDFs, exames) criptografados no dispositivo',
 			'IA offline opcional: o modelo é baixado e roda apenas no seu celular',
+			'Demo FHIR local (padrão hospitalar IPS/EPS): não sincroniza com hospitais nem prontuários nacionais',
 			'Bloqueio com PIN, padrão ou biometria',
 			'Backups locais .pillsbak com PBKDF2 + AES-256-GCM',
 			'Sem FCM nem analytics de sintomas por padrão',
@@ -376,7 +391,12 @@ export const pt: UI = {
 			{
 				question: 'A IA offline é obrigatória?',
 				answer:
-					'Não. É opcional: você pode baixar um modelo no dispositivo para dicas, perguntas para a consulta ou um chat curto. A inferência é local e só é usada quando você toca; sem modelo, o app funciona normalmente.',
+					'Não. É opcional: você pode baixar um modelo no dispositivo para dicas, perguntas para a consulta ou posologia clara. A inferência é local e só é usada quando você toca; sem modelo, o app funciona normalmente.',
+			},
+			{
+				question: 'O que é a demo FHIR?',
+				answer:
+					'FHIR é o padrão internacional de troca de dados clínicos entre sistemas hospitalares. Esta demo gera no dispositivo um JSON R4 somente leitura (Patient Summary IPS/EPS) para que hospitais e TI clínica vejam o formato. Não é pensada como função para pacientes, não é um prontuário nacional e não importa nem sincroniza com um hospital.',
 			},
 			{
 				question: 'Posso usar para várias pessoas?',
