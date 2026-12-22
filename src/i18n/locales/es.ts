@@ -68,13 +68,13 @@ export const es: UI = {
 				icon: 'calendar',
 				title: 'Calendario de tomas',
 				description:
-					'Vista diaria y semanal con pendientes, tomadas y omitidas. Marca la dosis desde la notificación o con un toque.',
+					'Vista diaria y semanal con pendientes, tomadas y omitidas. Marca la dosis desde la notificación o con un toque. Existencias de la caja: se descuentan al marcar tomada; ves lo que queda y los días estimados, y Reponer si quedan ≤ 3 días.',
 			},
 			{
 				icon: 'scan',
 				title: 'Escaneo multi-país',
 				description:
-					'Escanea el envase en ES, FR, IT, DE, AT y CH (CIMA, BDPM, AIFA, BfArM, BASG, Swissmedic). Vademecum ATC incluido.',
+					'Escanea el envase en ES, FR, IT, DE, AT y CH (CIMA, BDPM, AIFA, BfArM, BASG, Swissmedic). Vademecum ATC incluido. Al añadir, editar o escanear un medicamento se cruzan las alergias del perfil.',
 			},
 			{
 				icon: 'clipboard',
@@ -122,13 +122,13 @@ export const es: UI = {
 				icon: 'spark',
 				title: 'IA offline opcional',
 				description:
-					'Descarga un modelo en el dispositivo para tips, preguntas de visita y posología clara. Solo al pulsar; sin nube.',
+					'Descarga un modelo en el dispositivo para tips, preguntas de visita, posología clara y chips del historial. Sin chat libre. Solo al pulsar; sin nube.',
 			},
 			{
 				icon: 'alert',
 				title: 'Avisos clínicos orientativos',
 				description:
-					'Banners educativos según perfil × medicación, vitales o labs (alergia, embarazo×AINE, HTA, diabetes, renal…). No diagnostican.',
+					'Banners educativos según perfil × medicación, vitales o labs (alergia, embarazo×AINE, HTA, diabetes, renal…). De mayo a septiembre, aviso de crema solar y sensibilidad al sol si hay un fármaco fotosensible escaneado. No diagnostican.',
 			},
 			{
 				icon: 'fhir',
@@ -223,7 +223,7 @@ export const es: UI = {
 			{
 				id: 'calendario',
 				title: 'Calendario de tomas',
-				caption: 'Vista diaria con pendientes, tomadas y próxima dosis.',
+				caption: 'Vista diaria con pendientes, tomadas, próxima dosis y existencias de la caja.',
 			},
 			{
 				id: 'parte-historial',
@@ -386,12 +386,12 @@ export const es: UI = {
 			{
 				question: '¿Qué son los avisos clínicos orientativos?',
 				answer:
-					'Son banners educativos que cruzan tu perfil (alergias, condiciones, embarazo) con medicación, vitales o analíticas. Incluyen disclaimer y no diagnostican ni sustituyen criterio profesional.',
+					'Son banners educativos que cruzan tu perfil (alergias, condiciones, embarazo) con medicación, vitales o analíticas. Al añadir, editar o escanear un fármaco se comprueban las alergias. De mayo a septiembre hay aviso de sol y fotosensibilidad. Incluyen disclaimer y no diagnostican ni sustituyen criterio profesional.',
 			},
 			{
 				question: '¿La IA offline es obligatoria?',
 				answer:
-					'No. Es opcional: puedes descargar un modelo en el dispositivo para tips, preguntas de visita o posología clara. La inferencia es local y solo se usa cuando pulsas; sin modelo, la app funciona igual.',
+					'No. Es opcional: puedes descargar un modelo en el dispositivo para tips, preguntas de visita, posología clara o chips del historial. No hay chat libre. La inferencia es local y solo se usa cuando pulsas; sin modelo, la app funciona igual.',
 			},
 			{
 				question: '¿Qué es la demo FHIR?',

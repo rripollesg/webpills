@@ -68,13 +68,13 @@ export const fr: UI = {
 				icon: 'calendar',
 				title: 'Calendrier des prises',
 				description:
-					'Vues jour et semaine avec prises en attente, prises et omises. Marquez depuis la notification ou en un geste.',
+					'Vues jour et semaine avec prises en attente, prises et omises. Marquez depuis la notification ou en un geste. Stock de la boîte : les unités se déduisent à la prise ; la carte montre le reste et les jours estimés, avec réassort s’il reste 3 jours ou moins.',
 			},
 			{
 				icon: 'scan',
 				title: 'Scan multi-pays',
 				description:
-					'Scannez la boîte en ES, FR, IT, DE, AT et CH (CIMA, BDPM, AIFA, BfArM, BASG, Swissmedic). Vademecum ATC inclus.',
+					'Scannez la boîte en ES, FR, IT, DE, AT et CH (CIMA, BDPM, AIFA, BfArM, BASG, Swissmedic). Vademecum ATC inclus. À l’ajout, la modification ou le scan d’un médicament, les allergies du profil sont croisées.',
 			},
 			{
 				icon: 'clipboard',
@@ -122,13 +122,13 @@ export const fr: UI = {
 				icon: 'spark',
 				title: 'IA hors ligne optionnelle',
 				description:
-					"Téléchargez un modèle sur l'appareil pour des conseils, des questions de consultation et une posologie claire. Uniquement sur appui ; sans cloud.",
+					"Téléchargez un modèle sur l'appareil pour des conseils, des questions de consultation, une posologie claire et des puces de l’historique. Pas de chat libre. Uniquement sur appui ; sans cloud.",
 			},
 			{
 				icon: 'alert',
 				title: 'Alertes cliniques indicatives',
 				description:
-					'Bandeaux éducatifs selon profil × médicaments, constantes ou analyses (allergie, grossesse×AINS, HTA, diabète, rénal…). Ils ne posent pas de diagnostic.',
+					'Bandeaux éducatifs selon profil × médicaments, constantes ou analyses (allergie, grossesse×AINS, HTA, diabète, rénal…). De mai à septembre, rappel de crème solaire et alerte de sensibilité au soleil si un médicament scanné est photosensible. Ils ne posent pas de diagnostic.',
 			},
 			{
 				icon: 'fhir',
@@ -223,7 +223,7 @@ export const fr: UI = {
 			{
 				id: 'calendario',
 				title: 'Calendrier des prises',
-				caption: 'Vue quotidienne avec prises en attente, prises et prochaine dose.',
+				caption: 'Vue quotidienne avec prises en attente, prises, prochaine dose et stock de la boîte.',
 			},
 			{
 				id: 'parte-historial',
@@ -386,12 +386,12 @@ export const fr: UI = {
 			{
 				question: 'Que sont les alertes cliniques indicatives ?',
 				answer:
-					"Ce sont des bandeaux éducatifs qui croisent votre profil (allergies, pathologies, grossesse) avec médicaments, constantes ou analyses. Ils incluent un avertissement, ne posent pas de diagnostic et ne remplacent pas l'avis d'un professionnel.",
+					"Ce sont des bandeaux éducatifs qui croisent votre profil (allergies, pathologies, grossesse) avec médicaments, constantes ou analyses. À l’ajout, la modification ou le scan d’un médicament, les allergies sont vérifiées. De mai à septembre, un rappel de soleil et de photosensibilité s’affiche. Ils incluent un avertissement, ne posent pas de diagnostic et ne remplacent pas l'avis d'un professionnel.",
 			},
 			{
 				question: "L'IA hors ligne est-elle obligatoire ?",
 				answer:
-					"Non. Elle est optionnelle : vous pouvez télécharger un modèle sur l'appareil pour des conseils, des questions de consultation ou une posologie claire. L'inférence est locale et n'a lieu que lorsque vous appuyez ; sans modèle, l'app fonctionne de la même façon.",
+					"Non. Elle est optionnelle : vous pouvez télécharger un modèle sur l'appareil pour des conseils, des questions de consultation, une posologie claire ou des puces de l’historique. Il n’y a pas de chat libre. L'inférence est locale et n'a lieu que lorsque vous appuyez ; sans modèle, l'app fonctionne de la même façon.",
 			},
 			{
 				question: "Qu'est-ce que la démo FHIR ?",

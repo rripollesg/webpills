@@ -68,13 +68,13 @@ export const de: UI = {
 				icon: 'calendar',
 				title: 'Einnahmekalender',
 				description:
-					'Tages- und Wochenansicht mit ausstehenden, genommenen und übersprungenen Dosen. Markieren aus der Benachrichtigung oder mit einem Tipp.',
+					'Tages- und Wochenansicht mit ausstehenden, genommenen und übersprungenen Dosen. Markieren aus der Benachrichtigung oder mit einem Tipp. Packungsbestand: Einheiten werden beim Markieren als genommen abgezogen; die Karte zeigt Rest und geschätzte Tage, mit Nachfüllen bei 3 Tagen oder weniger.',
 			},
 			{
 				icon: 'scan',
 				title: 'Multi-Land-Scan',
 				description:
-					'Packung scannen in ES, FR, IT, DE, AT und CH (CIMA, BDPM, AIFA, BfArM, BASG, Swissmedic). ATC-Vademecum inklusive.',
+					'Packung scannen in ES, FR, IT, DE, AT und CH (CIMA, BDPM, AIFA, BfArM, BASG, Swissmedic). ATC-Vademecum inklusive. Beim Hinzufügen, Bearbeiten oder Scannen eines Medikaments werden die Allergien des Profils abgeglichen.',
 			},
 			{
 				icon: 'clipboard',
@@ -122,13 +122,13 @@ export const de: UI = {
 				icon: 'spark',
 				title: 'Optionale Offline-KI',
 				description:
-					'Laden Sie ein Modell auf Ihr Gerät für Tipps, Fragen für den Arztbesuch und verständliche Dosierungshinweise. Nur auf Tipp; keine Cloud.',
+					'Laden Sie ein Modell auf Ihr Gerät für Tipps, Fragen für den Arztbesuch, verständliche Dosierungshinweise und Chips der Historie. Kein freier Chat. Nur auf Tipp; keine Cloud.',
 			},
 			{
 				icon: 'alert',
 				title: 'Orientierende klinische Hinweise',
 				description:
-					'Lehrreiche Banner je nach Profil × Medikation, Vitalwerten oder Laborwerten (Allergie, Schwangerschaft×NSAR, Hypertonie, Diabetes, Niere…). Sie stellen keine Diagnose.',
+					'Lehrreiche Banner je nach Profil × Medikation, Vitalwerten oder Laborwerten (Allergie, Schwangerschaft×NSAR, Hypertonie, Diabetes, Niere…). Von Mai bis September Hinweis auf Sonnencreme und Sonnenempfindlichkeit, wenn ein gescanntes Arzneimittel photosensibilisierend ist. Sie stellen keine Diagnose.',
 			},
 			{
 				icon: 'fhir',
@@ -223,7 +223,7 @@ export const de: UI = {
 			{
 				id: 'calendario',
 				title: 'Einnahmekalender',
-				caption: 'Tagesansicht mit offenen, erledigten und nächster Einnahme.',
+				caption: 'Tagesansicht mit offenen, erledigten und nächster Einnahme sowie Packungsbestand.',
 			},
 			{
 				id: 'parte-historial',
@@ -386,12 +386,12 @@ export const de: UI = {
 			{
 				question: 'Was sind orientierende klinische Hinweise?',
 				answer:
-					'Das sind lehrreiche Banner, die Ihr Profil (Allergien, Erkrankungen, Schwangerschaft) mit Medikation, Vitalwerten oder Laborwerten abgleichen. Sie enthalten einen Hinweis, stellen keine Diagnose und ersetzen kein professionelles Urteil.',
+					'Das sind lehrreiche Banner, die Ihr Profil (Allergien, Erkrankungen, Schwangerschaft) mit Medikation, Vitalwerten oder Laborwerten abgleichen. Beim Hinzufügen, Bearbeiten oder Scannen eines Medikaments werden Allergien geprüft. Von Mai bis September gibt es einen Hinweis zu Sonne und Photosensibilität. Sie enthalten einen Hinweis, stellen keine Diagnose und ersetzen kein professionelles Urteil.',
 			},
 			{
 				question: 'Ist die Offline-KI verpflichtend?',
 				answer:
-					'Nein. Sie ist optional: Sie können ein Modell auf Ihr Gerät laden für Tipps, Fragen für den Arztbesuch oder verständliche Dosierungshinweise. Die Berechnung erfolgt lokal und nur, wenn Sie tippen; ohne Modell funktioniert die App genauso.',
+					'Nein. Sie ist optional: Sie können ein Modell auf Ihr Gerät laden für Tipps, Fragen für den Arztbesuch, verständliche Dosierungshinweise oder Chips der Historie. Es gibt keinen freien Chat. Die Berechnung erfolgt lokal und nur, wenn Sie tippen; ohne Modell funktioniert die App genauso.',
 			},
 			{
 				question: 'Was ist die FHIR-Demo?',

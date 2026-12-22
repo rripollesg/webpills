@@ -68,13 +68,13 @@ export const en: UI = {
 				icon: 'calendar',
 				title: 'Dose calendar',
 				description:
-					'Daily and weekly views with pending, taken and skipped doses. Mark from the notification or with a tap.',
+					'Daily and weekly views with pending, taken and skipped doses. Mark from the notification or with a tap. Box stock: units are deducted when a dose is marked taken; the card shows what remains and estimated days, with restock when 3 days or fewer remain.',
 			},
 			{
 				icon: 'scan',
 				title: 'Multi-country scan',
 				description:
-					'Scan packages in ES, FR, IT, DE, AT and CH (CIMA, BDPM, AIFA, BfArM, BASG, Swissmedic). ATC vademecum included.',
+					'Scan packages in ES, FR, IT, DE, AT and CH (CIMA, BDPM, AIFA, BfArM, BASG, Swissmedic). ATC vademecum included. Adding, editing or scanning a medicine cross-checks the profile allergies.',
 			},
 			{
 				icon: 'clipboard',
@@ -122,13 +122,13 @@ export const en: UI = {
 				icon: 'spark',
 				title: 'Optional offline AI',
 				description:
-					'Download a model onto your device for tips, visit questions and clear dosing wording. Only when you tap; no cloud.',
+					'Download a model onto your device for tips, visit questions, clear dosing wording and history chips. No free-form chat. Only when you tap; no cloud.',
 			},
 			{
 				icon: 'alert',
 				title: 'Indicative clinical alerts',
 				description:
-					'Educational banners based on profile × medication, vitals or labs (allergy, pregnancy×NSAIDs, hypertension, diabetes, kidney…). They do not diagnose.',
+					'Educational banners based on profile × medication, vitals or labs (allergy, pregnancy×NSAIDs, hypertension, diabetes, kidney…). From May to September, a sunscreen reminder and a sun-sensitivity alert if a scanned medicine is photosensitive. They do not diagnose.',
 			},
 			{
 				icon: 'fhir',
@@ -223,7 +223,7 @@ export const en: UI = {
 			{
 				id: 'calendario',
 				title: 'Dose calendar',
-				caption: 'Daily view with pending, taken doses and next reminder.',
+				caption: 'Daily view with pending, taken doses, next reminder and box stock.',
 			},
 			{
 				id: 'parte-historial',
@@ -386,12 +386,12 @@ export const en: UI = {
 			{
 				question: 'What are indicative clinical alerts?',
 				answer:
-					'They are educational banners that cross-check your profile (allergies, conditions, pregnancy) with medication, vitals or lab reports. They include a disclaimer and do not diagnose or replace professional judgement.',
+					'They are educational banners that cross-check your profile (allergies, conditions, pregnancy) with medication, vitals or lab reports. Adding, editing or scanning a medicine checks allergies. From May to September there is a sun and photosensitivity reminder. They include a disclaimer and do not diagnose or replace professional judgement.',
 			},
 			{
 				question: 'Is offline AI mandatory?',
 				answer:
-					'No. It is optional: you can download a model onto your device for tips, visit questions or clear dosing wording. Inference is local and only runs when you tap; without a model, the app works the same.',
+					'No. It is optional: you can download a model onto your device for tips, visit questions, clear dosing wording or history chips. There is no free-form chat. Inference is local and only runs when you tap; without a model, the app works the same.',
 			},
 			{
 				question: 'What is the FHIR demo?',
