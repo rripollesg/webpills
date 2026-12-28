@@ -46,8 +46,6 @@ export const de: UI = {
 			'ORIENTIERENDE KLINISCHE HINWEISE',
 			'GEWOHNHEITEN & ERNÄHRUNG',
 			'ALLERGIEN',
-			'ONKOLOGIE',
-			'FHIR KRANKENHAUSSTANDARD',
 			'SPRACHBEFEHLE',
 			'ANDROID-WIDGETS',
 			'PILLS TV',
@@ -62,31 +60,25 @@ export const de: UI = {
 		eyebrow: 'Funktionen',
 		title: 'Alles, was Sie für Ihre Gesundheit brauchen',
 		description:
-			'Medikation, Historie, Onkologie, Allergien, Ernährung, Tagebuch, Zyklus, Schwangerschaft, Vitalwerte, FHIR-Demo für Krankenhäuser und optionale KI auf dem Gerät — damit Ihre Daten Ihr Handy nicht verlassen.',
+			'Medikation, Historie, Allergien, Ernährung, Tagebuch, Zyklus, Schwangerschaft, Vitalwerte und optionale KI auf dem Gerät — damit Ihre Daten Ihr Handy nicht verlassen.',
 		items: [
 			{
 				icon: 'calendar',
 				title: 'Einnahmekalender',
 				description:
-					'Tages- und Wochenansicht mit ausstehenden, genommenen und übersprungenen Dosen. Markieren aus der Benachrichtigung oder mit einem Tipp. Packungsbestand: Einheiten werden beim Markieren als genommen abgezogen; die Karte zeigt Rest und geschätzte Tage, mit Nachfüllen bei 3 Tagen oder weniger.',
+					'Tages- und Wochenansicht mit ausstehenden, genommenen und übersprungenen Dosen. Markieren aus der Benachrichtigung oder mit einem Tipp.',
 			},
 			{
 				icon: 'scan',
 				title: 'Multi-Land-Scan',
 				description:
-					'Packung scannen in ES, FR, IT, DE, AT und CH (CIMA, BDPM, AIFA, BfArM, BASG, Swissmedic). ATC-Vademecum inklusive. Beim Hinzufügen, Bearbeiten oder Scannen eines Medikaments werden die Allergien des Profils abgeglichen.',
+					'Packung scannen in ES, FR, IT, DE, AT und CH (CIMA, BDPM, AIFA, BfArM, BASG, Swissmedic). ATC-Vademecum inklusive.',
 			},
 			{
 				icon: 'clipboard',
 				title: 'Klinische Historie',
 				description:
 					'Notizen, Termine, Laborberichte mit OCR und gelernten Aliasen. Optionale Zusammenfassung vor dem PDF; einheitliche Timeline.',
-			},
-			{
-				icon: 'oncology',
-				title: 'Onkologie',
-				description:
-					'Diagnosen mit onkologischen Feldern, Stadium I–IV und Freitext. Statusänderungen erzeugen Ereignisse in Historie und PDF. Nur informativ.',
 			},
 			{
 				icon: 'leaf',
@@ -122,19 +114,13 @@ export const de: UI = {
 				icon: 'spark',
 				title: 'Optionale Offline-KI',
 				description:
-					'Laden Sie ein Modell auf Ihr Gerät für Tipps, Fragen für den Arztbesuch, verständliche Dosierungshinweise und Chips der Historie. Kein freier Chat. Nur auf Tipp; keine Cloud.',
+					'Laden Sie ein Modell auf Ihr Gerät für Tipps, Fragen für den Arztbesuch, verständliche Dosierungshinweise und einen kurzen Chat. Nur auf Tipp; keine Cloud.',
 			},
 			{
 				icon: 'alert',
 				title: 'Orientierende klinische Hinweise',
 				description:
-					'Lehrreiche Banner je nach Profil × Medikation, Vitalwerten oder Laborwerten (Allergie, Schwangerschaft×NSAR, Hypertonie, Diabetes, Niere…). Von Mai bis September Hinweis auf Sonnencreme und Sonnenempfindlichkeit, wenn ein gescanntes Arzneimittel photosensibilisierend ist. Sie stellen keine Diagnose.',
-			},
-			{
-				icon: 'fhir',
-				title: 'FHIR-Demo für Krankenhäuser',
-				description:
-					'FHIR ist der klinische Datenaustausch-Standard der Krankenhäuser. Lokale IPS/EPS-Demo (schreibgeschütztes R4-JSON), damit Kliniken und klinische IT Interoperabilität bewerten können. Keine Patientenfunktion und keine nationale Gesundheitsakte.',
+					'Lehrreiche Banner je nach Profil × Medikation, Vitalwerten oder Laborwerten (Allergie, Schwangerschaft×NSAR, Hypertonie, Diabetes, Niere…). Sie stellen keine Diagnose.',
 			},
 			{
 				icon: 'mic',
@@ -203,7 +189,7 @@ export const de: UI = {
 		eyebrow: 'Screenshots',
 		title: 'Die App, wie Sie sie täglich nutzen',
 		description:
-			'Medikation, klinische Historie, Onkologie, Allergien, Ernährung, Tagebuch, Vitalwerte, Zyklus, Schwangerschaft und FHIR-Demo für Krankenhäuser.',
+			'Medikation, klinische Historie, Allergien, Ernährung, Tagebuch, Vitalwerte, Zyklus und Schwangerschaft.',
 		gallery: [
 			{
 				id: 'historial',
@@ -223,7 +209,7 @@ export const de: UI = {
 			{
 				id: 'calendario',
 				title: 'Einnahmekalender',
-				caption: 'Tagesansicht mit offenen, erledigten und nächster Einnahme sowie Packungsbestand.',
+				caption: 'Tagesansicht mit offenen, erledigten und nächster Einnahme.',
 			},
 			{
 				id: 'parte-historial',
@@ -330,9 +316,8 @@ export const de: UI = {
 			'Master-Schlüssel in Keychain / Keystore mit HKDF-SHA256-Ableitung',
 			'Anhänge (PDFs, Laborberichte) auf dem Gerät verschlüsselt',
 			'Optionale Offline-KI: Das Modell wird heruntergeladen und läuft nur auf Ihrem Handy',
-			'Lokale FHIR-Demo (Krankenhausstandard IPS/EPS): synchronisiert nicht mit Krankenhäusern oder nationalen Akten',
-			'Sperre mit PIN, Muster oder Biometrie',
-			'Lokale .pillsbak-Backups mit PBKDF2 + AES-256-GCM',
+			'Sperre mit PIN, Muster oder Biometrie (PBKDF2-HMAC-SHA256, 600.000 Iterationen)',
+			'Lokale .pillsbak-Backups verschlüsselt mit Argon2id + AES-256-GCM',
 			'Kein FCM und keine Symptom-Analytics standardmäßig',
 		],
 	},
@@ -386,17 +371,12 @@ export const de: UI = {
 			{
 				question: 'Was sind orientierende klinische Hinweise?',
 				answer:
-					'Das sind lehrreiche Banner, die Ihr Profil (Allergien, Erkrankungen, Schwangerschaft) mit Medikation, Vitalwerten oder Laborwerten abgleichen. Beim Hinzufügen, Bearbeiten oder Scannen eines Medikaments werden Allergien geprüft. Von Mai bis September gibt es einen Hinweis zu Sonne und Photosensibilität. Sie enthalten einen Hinweis, stellen keine Diagnose und ersetzen kein professionelles Urteil.',
+					'Das sind lehrreiche Banner, die Ihr Profil (Allergien, Erkrankungen, Schwangerschaft) mit Medikation, Vitalwerten oder Laborwerten abgleichen. Sie enthalten einen Hinweis, stellen keine Diagnose und ersetzen kein professionelles Urteil.',
 			},
 			{
 				question: 'Ist die Offline-KI verpflichtend?',
 				answer:
-					'Nein. Sie ist optional: Sie können ein Modell auf Ihr Gerät laden für Tipps, Fragen für den Arztbesuch, verständliche Dosierungshinweise oder Chips der Historie. Es gibt keinen freien Chat. Die Berechnung erfolgt lokal und nur, wenn Sie tippen; ohne Modell funktioniert die App genauso.',
-			},
-			{
-				question: 'Was ist die FHIR-Demo?',
-				answer:
-					'FHIR ist der internationale Standard für den Austausch klinischer Daten zwischen Krankenhaussystemen. Diese Demo erzeugt auf dem Gerät ein schreibgeschütztes R4-JSON (Patient Summary IPS/EPS), damit Krankenhäuser und klinische IT das Format sehen. Sie ist keine Patientenfunktion, keine nationale Gesundheitsakte und importiert oder synchronisiert nicht mit einem Krankenhaus.',
+					'Nein. Sie ist optional: Sie können ein Modell auf Ihr Gerät laden für Tipps, Fragen für den Arztbesuch oder einen kurzen Chat. Die Berechnung erfolgt lokal und nur, wenn Sie tippen; ohne Modell funktioniert die App genauso.',
 			},
 			{
 				question: 'Kann ich es für mehrere Personen nutzen?',
@@ -411,7 +391,7 @@ export const de: UI = {
 			{
 				question: 'Sind meine Daten sicher?',
 				answer:
-					'Ja. Auf Android und iOS nutzt die Datenbank SQLCipher mit einem Schlüssel in Keychain/Keystore. Backups sind lokal und passwortverschlüsselt.',
+					'Ja. Auf Android und iOS nutzt die Datenbank SQLCipher mit einem Schlüssel in Keychain/Keystore. Lokale .pillsbak-Backups nutzen Argon2id + AES-256-GCM; die Sperre nutzt PBKDF2 mit 600.000 Iterationen.',
 			},
 			{
 				question: 'Welche pills://-Links nutzen Sprachbefehle?',

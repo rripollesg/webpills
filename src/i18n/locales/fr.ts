@@ -46,8 +46,6 @@ export const fr: UI = {
 			'ALERTES CLINIQUES INDICATIVES',
 			'HABITUDES ET ALIMENTATION',
 			'ALLERGIES',
-			'ONCOLOGIE',
-			'FHIR STANDARD HOSPITALIER',
 			'COMMANDES VOCALES',
 			'WIDGETS ANDROID',
 			'PILLS TV',
@@ -62,31 +60,25 @@ export const fr: UI = {
 		eyebrow: 'Fonctions',
 		title: "Tout ce qu'il faut pour prendre soin de votre santé",
 		description:
-			'Médicaments, historique, oncologie, allergies, alimentation, journal, cycle, grossesse, constantes, démo FHIR pour hôpitaux et IA optionnelle sur l’appareil — conçue pour que vos informations ne quittent pas votre téléphone.',
+			'Médicaments, historique, allergies, alimentation, journal, cycle, grossesse, constantes et IA optionnelle sur l’appareil — conçue pour que vos informations ne quittent pas votre téléphone.',
 		items: [
 			{
 				icon: 'calendar',
 				title: 'Calendrier des prises',
 				description:
-					'Vues jour et semaine avec prises en attente, prises et omises. Marquez depuis la notification ou en un geste. Stock de la boîte : les unités se déduisent à la prise ; la carte montre le reste et les jours estimés, avec réassort s’il reste 3 jours ou moins.',
+					'Vues jour et semaine avec prises en attente, prises et omises. Marquez depuis la notification ou en un geste.',
 			},
 			{
 				icon: 'scan',
 				title: 'Scan multi-pays',
 				description:
-					'Scannez la boîte en ES, FR, IT, DE, AT et CH (CIMA, BDPM, AIFA, BfArM, BASG, Swissmedic). Vademecum ATC inclus. À l’ajout, la modification ou le scan d’un médicament, les allergies du profil sont croisées.',
+					'Scannez la boîte en ES, FR, IT, DE, AT et CH (CIMA, BDPM, AIFA, BfArM, BASG, Swissmedic). Vademecum ATC inclus.',
 			},
 			{
 				icon: 'clipboard',
 				title: 'Historique clinique',
 				description:
 					"Notes, rendez-vous, analyses avec OCR et alias appris. Résumé narratif optionnel avant le PDF ; chronologie unifiée.",
-			},
-			{
-				icon: 'oncology',
-				title: 'Oncologie',
-				description:
-					'Diagnostics avec champs oncologiques, stade I–IV et détail libre. Les changements de statut créent des événements dans l’historique et le PDF. Uniquement informatif.',
 			},
 			{
 				icon: 'leaf',
@@ -122,19 +114,13 @@ export const fr: UI = {
 				icon: 'spark',
 				title: 'IA hors ligne optionnelle',
 				description:
-					"Téléchargez un modèle sur l'appareil pour des conseils, des questions de consultation, une posologie claire et des puces de l’historique. Pas de chat libre. Uniquement sur appui ; sans cloud.",
+					"Téléchargez un modèle sur l'appareil pour des conseils, des questions de consultation, une posologie claire et un court chat. Uniquement sur appui ; sans cloud.",
 			},
 			{
 				icon: 'alert',
 				title: 'Alertes cliniques indicatives',
 				description:
-					'Bandeaux éducatifs selon profil × médicaments, constantes ou analyses (allergie, grossesse×AINS, HTA, diabète, rénal…). De mai à septembre, rappel de crème solaire et alerte de sensibilité au soleil si un médicament scanné est photosensible. Ils ne posent pas de diagnostic.',
-			},
-			{
-				icon: 'fhir',
-				title: 'Démo FHIR pour hôpitaux',
-				description:
-					'FHIR est le standard d’échange clinique utilisé par les hôpitaux. Démo locale IPS/EPS (JSON R4 en lecture seule) pour que les établissements et l’IT clinique évaluent l’interopérabilité. Ce n’est pas une fonction patient ni un dossier de santé national.',
+					'Bandeaux éducatifs selon profil × médicaments, constantes ou analyses (allergie, grossesse×AINS, HTA, diabète, rénal…). Ils ne posent pas de diagnostic.',
 			},
 			{
 				icon: 'mic',
@@ -203,7 +189,7 @@ export const fr: UI = {
 		eyebrow: 'Captures',
 		title: "L'app telle que vous l'utilisez chaque jour",
 		description:
-			'Médicaments, historique clinique, oncologie, allergies, alimentation, journal, constantes, cycle, grossesse et démo FHIR pour hôpitaux.',
+			'Médicaments, historique clinique, allergies, alimentation, journal, constantes, cycle et grossesse.',
 		gallery: [
 			{
 				id: 'historial',
@@ -223,7 +209,7 @@ export const fr: UI = {
 			{
 				id: 'calendario',
 				title: 'Calendrier des prises',
-				caption: 'Vue quotidienne avec prises en attente, prises, prochaine dose et stock de la boîte.',
+				caption: 'Vue quotidienne avec prises en attente, prises et prochaine dose.',
 			},
 			{
 				id: 'parte-historial',
@@ -330,9 +316,8 @@ export const fr: UI = {
 			'Clé maître dans Keychain / Keystore avec dérivation HKDF-SHA256',
 			"Pièces jointes (PDF, analyses) chiffrées sur l'appareil",
 			'IA hors ligne optionnelle : le modèle est téléchargé et ne tourne que sur votre téléphone',
-			'Démo FHIR locale (standard hospitalier IPS/EPS) : ne synchronise pas avec les hôpitaux ni un dossier national',
-			'Verrouillage par code PIN, schéma ou biométrie',
-			'Sauvegardes locales .pillsbak avec PBKDF2 + AES-256-GCM',
+			'Verrouillage par code PIN, schéma ou biométrie (PBKDF2-HMAC-SHA256, 600 000 itérations)',
+			'Sauvegardes locales .pillsbak chiffrées avec Argon2id + AES-256-GCM',
 			"Pas de FCM ni d'analytics de symptômes par défaut",
 		],
 	},
@@ -386,17 +371,12 @@ export const fr: UI = {
 			{
 				question: 'Que sont les alertes cliniques indicatives ?',
 				answer:
-					"Ce sont des bandeaux éducatifs qui croisent votre profil (allergies, pathologies, grossesse) avec médicaments, constantes ou analyses. À l’ajout, la modification ou le scan d’un médicament, les allergies sont vérifiées. De mai à septembre, un rappel de soleil et de photosensibilité s’affiche. Ils incluent un avertissement, ne posent pas de diagnostic et ne remplacent pas l'avis d'un professionnel.",
+					"Ce sont des bandeaux éducatifs qui croisent votre profil (allergies, pathologies, grossesse) avec médicaments, constantes ou analyses. Ils incluent un avertissement, ne posent pas de diagnostic et ne remplacent pas l'avis d'un professionnel.",
 			},
 			{
 				question: "L'IA hors ligne est-elle obligatoire ?",
 				answer:
-					"Non. Elle est optionnelle : vous pouvez télécharger un modèle sur l'appareil pour des conseils, des questions de consultation, une posologie claire ou des puces de l’historique. Il n’y a pas de chat libre. L'inférence est locale et n'a lieu que lorsque vous appuyez ; sans modèle, l'app fonctionne de la même façon.",
-			},
-			{
-				question: "Qu'est-ce que la démo FHIR ?",
-				answer:
-					"FHIR est le standard international d'échange de données cliniques entre systèmes hospitaliers. Cette démo génère sur l'appareil un JSON R4 en lecture seule (Patient Summary IPS/EPS) pour que les hôpitaux et l'IT clinique voient le format. Ce n'est pas une fonction destinée aux patients, ce n'est pas un résumé de santé national, et elle n'importe ni ne synchronise avec un hôpital.",
+					"Non. Elle est optionnelle : vous pouvez télécharger un modèle sur l'appareil pour des conseils, des questions de consultation ou un court chat. L'inférence est locale et n'a lieu que lorsque vous appuyez ; sans modèle, l'app fonctionne de la même façon.",
 			},
 			{
 				question: "Puis-je l'utiliser pour plusieurs personnes ?",
@@ -411,7 +391,7 @@ export const fr: UI = {
 			{
 				question: 'Mes données sont-elles en sécurité ?',
 				answer:
-					'Oui. Sur Android et iOS, la base utilise SQLCipher avec une clé dans Keychain/Keystore. Les sauvegardes sont locales et chiffrées par mot de passe.',
+					'Oui. Sur Android et iOS, la base utilise SQLCipher avec une clé dans Keychain/Keystore. Les sauvegardes .pillsbak sont locales et utilisent Argon2id + AES-256-GCM ; le verrouillage, PBKDF2 avec 600 000 itérations.',
 			},
 			{
 				question: 'Quels liens pills:// utilisent les commandes vocales ?',

@@ -46,8 +46,6 @@ export const pt: UI = {
 			'AVISOS CLÍNICOS ORIENTATIVOS',
 			'HÁBITOS E DIETA',
 			'ALERGIAS',
-			'ONCOLOGIA',
-			'FHIR PADRÃO HOSPITALAR',
 			'COMANDOS DE VOZ',
 			'WIDGETS ANDROID',
 			'PILLS TV',
@@ -62,31 +60,25 @@ export const pt: UI = {
 		eyebrow: 'Funções',
 		title: 'Tudo o que você precisa para cuidar da saúde',
 		description:
-			'Medicação, histórico, oncologia, alergias, dieta, diário, ciclo, gravidez, sinais vitais, demo FHIR para hospitais e IA opcional no dispositivo — pensado para que as informações não saiam do seu celular.',
+			'Medicação, histórico, alergias, dieta, diário, ciclo, gravidez, sinais vitais e IA opcional no dispositivo — pensado para que as informações não saiam do seu celular.',
 		items: [
 			{
 				icon: 'calendar',
 				title: 'Calendário de doses',
 				description:
-					'Visão diária e semanal com pendentes, tomadas e omitidas. Marque pela notificação ou com um toque. Estoque da caixa: as unidades são descontadas ao marcar a tomada; o cartão mostra o que resta e os dias estimados, com reposição se restarem ≤ 3 dias.',
+					'Visão diária e semanal com pendentes, tomadas e omitidas. Marque pela notificação ou com um toque.',
 			},
 			{
 				icon: 'scan',
 				title: 'Escaneamento multi-país',
 				description:
-					'Escaneie a embalagem em ES, FR, IT, DE, AT e CH (CIMA, BDPM, AIFA, BfArM, BASG, Swissmedic). Vademecum ATC incluído. Ao adicionar, editar ou escanear um medicamento, cruzam-se as alergias do perfil.',
+					'Escaneie a embalagem em ES, FR, IT, DE, AT e CH (CIMA, BDPM, AIFA, BfArM, BASG, Swissmedic). Vademecum ATC incluído.',
 			},
 			{
 				icon: 'clipboard',
 				title: 'Histórico clínico',
 				description:
 					'Notas, consultas, exames com OCR e aliases aprendidos. Resumo narrativo opcional antes do PDF; linha do tempo unificada.',
-			},
-			{
-				icon: 'oncology',
-				title: 'Oncologia',
-				description:
-					'Diagnósticos com campos oncológicos, estágio I–IV e detalhe livre. Mudanças de status criam eventos no histórico e no PDF. Apenas informativo.',
 			},
 			{
 				icon: 'leaf',
@@ -122,19 +114,13 @@ export const pt: UI = {
 				icon: 'spark',
 				title: 'IA offline opcional',
 				description:
-					'Baixe um modelo no dispositivo para dicas, perguntas para a consulta, posologia clara e chips do histórico. Sem chat livre. Só ao tocar; sem nuvem.',
+					'Baixe um modelo no dispositivo para dicas, perguntas para a consulta, posologia clara e chat curto. Só ao tocar; sem nuvem.',
 			},
 			{
 				icon: 'alert',
 				title: 'Avisos clínicos orientativos',
 				description:
-					'Banners educativos conforme perfil × medicação, sinais vitais ou exames (alergia, gravidez×AINE, hipertensão, diabetes, renal…). De maio a setembro, lembrete de protetor solar e aviso de sensibilidade ao sol se um medicamento escaneado for fotossensível. Não diagnosticam.',
-			},
-			{
-				icon: 'fhir',
-				title: 'Demo FHIR para hospitais',
-				description:
-					'FHIR é o padrão de troca clínica usado pelos hospitais. Demo local IPS/EPS (JSON R4 somente leitura) para que centros e TI clínica avaliem interoperabilidade. Não é uma função para pacientes nem um prontuário nacional.',
+					'Banners educativos conforme perfil × medicação, sinais vitais ou exames (alergia, gravidez×AINE, hipertensão, diabetes, renal…). Não diagnosticam.',
 			},
 			{
 				icon: 'mic',
@@ -203,7 +189,7 @@ export const pt: UI = {
 		eyebrow: 'Capturas',
 		title: 'O app como você usa todo dia',
 		description:
-			'Medicação, histórico clínico, oncologia, alergias, dieta, diário, sinais vitais, ciclo, gravidez e demo FHIR para hospitais.',
+			'Medicação, histórico clínico, alergias, dieta, diário, sinais vitais, ciclo e gravidez.',
 		gallery: [
 			{
 				id: 'historial',
@@ -223,7 +209,7 @@ export const pt: UI = {
 			{
 				id: 'calendario',
 				title: 'Calendário de doses',
-				caption: 'Visão diária com pendentes, tomadas, próxima dose e estoque da caixa.',
+				caption: 'Visão diária com pendentes, tomadas e próxima dose.',
 			},
 			{
 				id: 'parte-historial',
@@ -330,9 +316,8 @@ export const pt: UI = {
 			'Chave mestra no Keychain / Keystore com derivação HKDF-SHA256',
 			'Anexos (PDFs, exames) criptografados no dispositivo',
 			'IA offline opcional: o modelo é baixado e roda apenas no seu celular',
-			'Demo FHIR local (padrão hospitalar IPS/EPS): não sincroniza com hospitais nem prontuários nacionais',
-			'Bloqueio com PIN, padrão ou biometria',
-			'Backups locais .pillsbak com PBKDF2 + AES-256-GCM',
+			'Bloqueio com PIN, padrão ou biometria (PBKDF2-HMAC-SHA256, 600.000 iterações)',
+			'Backups locais .pillsbak criptografados com Argon2id + AES-256-GCM',
 			'Sem FCM nem analytics de sintomas por padrão',
 		],
 	},
@@ -386,17 +371,12 @@ export const pt: UI = {
 			{
 				question: 'O que são os avisos clínicos orientativos?',
 				answer:
-					'São banners educativos que cruzam seu perfil (alergias, condições, gravidez) com medicação, sinais vitais ou exames. Ao adicionar, editar ou escanear um medicamento, as alergias são verificadas. De maio a setembro há aviso de sol e fotossensibilidade. Incluem aviso legal e não diagnosticam nem substituem o critério profissional.',
+					'São banners educativos que cruzam seu perfil (alergias, condições, gravidez) com medicação, sinais vitais ou exames. Incluem aviso legal e não diagnosticam nem substituem o critério profissional.',
 			},
 			{
 				question: 'A IA offline é obrigatória?',
 				answer:
-					'Não. É opcional: você pode baixar um modelo no dispositivo para dicas, perguntas para a consulta, posologia clara ou chips do histórico. Não há chat livre. A inferência é local e só é usada quando você toca; sem modelo, o app funciona normalmente.',
-			},
-			{
-				question: 'O que é a demo FHIR?',
-				answer:
-					'FHIR é o padrão internacional de troca de dados clínicos entre sistemas hospitalares. Esta demo gera no dispositivo um JSON R4 somente leitura (Patient Summary IPS/EPS) para que hospitais e TI clínica vejam o formato. Não é pensada como função para pacientes, não é um prontuário nacional e não importa nem sincroniza com um hospital.',
+					'Não. É opcional: você pode baixar um modelo no dispositivo para dicas, perguntas para a consulta ou um chat curto. A inferência é local e só é usada quando você toca; sem modelo, o app funciona normalmente.',
 			},
 			{
 				question: 'Posso usar para várias pessoas?',
@@ -411,7 +391,7 @@ export const pt: UI = {
 			{
 				question: 'Meus dados estão seguros?',
 				answer:
-					'Sim. No Android e iOS o banco usa SQLCipher com chave no Keychain/Keystore. Os backups são locais e criptografados com senha.',
+					'Sim. No Android e iOS o banco usa SQLCipher com chave no Keychain/Keystore. Os backups .pillsbak são locais e usam Argon2id + AES-256-GCM; o bloqueio usa PBKDF2 com 600.000 iterações.',
 			},
 			{
 				question: 'Quais links pills:// os comandos de voz usam?',
