@@ -4,10 +4,10 @@ export const fr: UI = {
 	meta: {
 		title: 'Pills — Votre santé, chiffrée dans votre poche',
 		description:
-			'Rappels de médicaments, historique clinique, journal avec carte corporelle, cycle menstruel et constantes avec sommeil et montre connectée. Glucose CGM et scan dans 6 pays. Données chiffrées sur votre appareil.',
+			'Rappels de médicaments, historique clinique, journal avec carte corporelle, cycle et grossesse, constantes avec CGM et sommeil, alertes cliniques indicatives et IA hors ligne optionnelle. Scan dans 6 pays. Données chiffrées sur votre appareil.',
 		keywords:
-			'Pills, médicaments, rappel de pilules, historique clinique, journal de santé, cycle menstruel, constantes vitales, confidentialité, chiffrement, Android, iOS',
-		copyright: '© Serefor · Pills 2025',
+			'Pills, médicaments, rappel de pilules, historique clinique, journal de santé, cycle menstruel, grossesse, constantes vitales, IA hors ligne, confidentialité, chiffrement, Android, iOS',
+		copyright: '© Serefor · Pills 2026',
 	},
 	nav: {
 		features: 'Fonctions',
@@ -26,14 +26,14 @@ export const fr: UI = {
 		titleBefore: 'Vos médicaments et votre santé,',
 		titleAccent: 'chiffrés dans votre poche',
 		description:
-			'Pills se souvient de chaque prise, conserve votre historique clinique, votre journal avec carte corporelle et votre cycle. Constantes vitales que vous pouvez ajouter, glucose CGM et scan dans 6 pays — tout chiffré sur votre appareil.',
+			'Pills se souvient de chaque prise et conserve votre historique clinique, votre journal, votre cycle et votre grossesse. CGM, sommeil, alertes cliniques indicatives et IA hors ligne optionnelle — tout chiffré sur votre appareil.',
 		ctaPrimary: 'Télécharger Pills',
 		ctaSecondary: 'Voir toutes les fonctions',
 	},
 	stats: {
 		items: [
 			{ value: 'TV', label: 'Notifications et Pills TV' },
-			{ value: '7', label: "Langues d'interface" },
+			{ value: '8', label: "Langues d'interface" },
 			{ value: '6+', label: 'Constantes ajoutables' },
 			{ value: 'AES-256', label: 'Sauvegardes chiffrées' },
 		],
@@ -41,6 +41,11 @@ export const fr: UI = {
 			'GLUCOSE CGM AUTO-SYNC',
 			'SOMMEIL ET MONTRE CONNECTÉE',
 			"OCR D'ANALYSES",
+			'IA HORS LIGNE OPTIONNELLE',
+			'SUIVI DE GROSSESSE',
+			'ALERTES CLINIQUES INDICATIVES',
+			'HABITUDES ET ALIMENTATION',
+			'ALLERGIES',
 			'COMMANDES VOCALES',
 			'WIDGETS ANDROID',
 			'PILLS TV',
@@ -55,7 +60,7 @@ export const fr: UI = {
 		eyebrow: 'Fonctions',
 		title: "Tout ce qu'il faut pour prendre soin de votre santé",
 		description:
-			'Une seule app pour médicaments, historique clinique, journal, cycle, constantes et sommeil — conçue pour que vos informations ne quittent pas votre appareil.',
+			'Médicaments, historique, allergies, alimentation, journal, cycle, grossesse, constantes et IA optionnelle sur l’appareil — conçue pour que vos informations ne quittent pas votre téléphone.',
 		items: [
 			{
 				icon: 'calendar',
@@ -73,25 +78,49 @@ export const fr: UI = {
 				icon: 'clipboard',
 				title: 'Historique clinique',
 				description:
-					'Notes, rendez-vous, équipe soignante et analyses avec OCR. Chronologie unifiée en lecture seule pour préserver le contexte.',
+					"Notes, rendez-vous, analyses avec OCR et alias appris. Résumé narratif optionnel avant le PDF ; chronologie unifiée.",
+			},
+			{
+				icon: 'leaf',
+				title: 'Allergies et alimentation',
+				description:
+					'Notez allergies, intolérances et préférences alimentaires. Scannez un produit pour l’ajouter et être averti en cas d’allergie. Uniquement informatif.',
 			},
 			{
 				icon: 'heart',
 				title: 'Constantes et sommeil',
 				description:
-					'Tension, glucose avec auto-sync CGM, sommeil et FC au repos depuis montre connectée (Health Connect), IMC, température et SpO₂.',
+					'Tension, glucose avec auto-sync CGM, sommeil et FC au repos (Health Connect), graphiques avec lignes de référence, IMC, température et SpO₂.',
 			},
 			{
 				icon: 'droplet',
 				title: 'Cycle menstruel',
 				description:
-					'Calendrier, flux quotidien, prédiction des règles et fenêtre fertile. Liez votre contraceptif oral au suivi.',
+					'Calendrier, flux quotidien, test de grossesse et prédiction plus fiable si le cycle est stable. PDF dédié gratuit.',
+			},
+			{
+				icon: 'baby',
+				title: 'Suivi de grossesse',
+				description:
+					'Hub par trimestres : mesures, journaux, contractions et guide prénatal. Rapport PDF dédié gratuit.',
 			},
 			{
 				icon: 'body',
 				title: 'Journal avec carte corporelle',
 				description:
-					"Marquez les zones, l'intensité EVA 0–10 et l'orientation locale CIE-10. Tout calculé hors ligne sur votre appareil.",
+					"Marquez les zones, l'intensité EVA 0–10 et l'orientation locale CIE-10 (aussi bassin ↔ cycle). Tout hors ligne sur votre appareil.",
+			},
+			{
+				icon: 'spark',
+				title: 'IA hors ligne optionnelle',
+				description:
+					"Téléchargez un modèle sur l'appareil pour des conseils, des questions de consultation, une posologie claire et un court chat. Uniquement sur appui ; sans cloud.",
+			},
+			{
+				icon: 'alert',
+				title: 'Alertes cliniques indicatives',
+				description:
+					'Bandeaux éducatifs selon profil × médicaments, constantes ou analyses (allergie, grossesse×AINS, HTA, diabète, rénal…). Ils ne posent pas de diagnostic.',
 			},
 			{
 				icon: 'mic',
@@ -103,7 +132,7 @@ export const fr: UI = {
 				icon: 'users',
 				title: 'Multi-profil',
 				description:
-					'Plusieurs personnes sur le même appareil, chacune avec médicaments, journal et cycle isolés.',
+					'Plusieurs personnes sur le même appareil. Pathologies, allergies, habitudes et notes alimentaires par profil.',
 			},
 			{
 				icon: 'tv',
@@ -137,21 +166,21 @@ export const fr: UI = {
 			},
 		},
 		cycle: {
-			eyebrow: 'Cycle menstruel',
-			title: 'Calendrier, analyse et prédiction de votre cycle',
+			eyebrow: 'Cycle et grossesse',
+			title: 'Cycle, prédiction stable et suivi de grossesse',
 			description:
-				'Enregistrez flux et symptômes chaque jour, visualisez les phases sur le calendrier mensuel et recevez des alertes pour les prochaines règles et la fenêtre fertile estimée.',
+				'Enregistrez flux, symptômes et test de grossesse. Si le cycle est stable, la prédiction utilise votre moyenne. Activez le hub grossesse avec guide par trimestres et PDF dédié.',
 			bullets: [
-				'Analyse de régularité (NORMAL / ANORMAL) avec graphique',
-				'Historique des règles modifiable, sans perdre vos symptômes',
-				'Rapport PDF dédié au cycle',
-				'Ne remplace ni contraception ni diagnostic',
+				'Test de grossesse dans le journal quotidien (positif → guide prénatal)',
+				"Prédiction basée sur la moyenne de l'historique quand le cycle est stable",
+				'PDF gratuit du cycle ou du suivi de grossesse',
+				'Indicatif : ne remplace ni contraception ni avis obstétrical',
 			],
 			mock: {
 				phaseLabel: 'Phase actuelle',
 				phase: 'Folliculaire / lutéale',
 				ovulation: 'Ovulation dans 3 jours',
-				nextPeriod: 'Prochaines règles dans 17 jours',
+				nextPeriod: 'Prochaines règles dans 17 jours (cycle stable)',
 				button: "Marquer la fin des règles aujourd'hui",
 			},
 		},
@@ -160,7 +189,7 @@ export const fr: UI = {
 		eyebrow: 'Captures',
 		title: "L'app telle que vous l'utilisez chaque jour",
 		description:
-			'Médicaments, historique clinique, journal, constantes avec sommeil et cycle.',
+			'Médicaments, historique clinique, allergies, alimentation, journal, constantes, cycle et grossesse.',
 		gallery: [
 			{
 				id: 'historial',
@@ -195,12 +224,28 @@ export const fr: UI = {
 			{
 				id: 'ciclo-registro',
 				title: 'Journal du cycle',
-				caption: 'Flux du jour, symptômes et pertes avec sélection rapide.',
+				caption: 'Flux du jour, symptômes, test de grossesse et sélection rapide.',
 			},
 			{
 				id: 'perfil',
 				title: 'Profil et réglages',
-				caption: 'Multi-profil, verrouillage biométrique et préférences.',
+				caption: 'Multi-profil, habitudes, alimentation, IA hors ligne optionnelle et verrouillage biométrique.',
+			},
+			{
+				id: 'familia',
+				title: 'Antécédents familiaux',
+				caption: 'Arbre familial avec les affections notées par parenté. Uniquement informatif.',
+			},
+			{
+				id: 'alergias',
+				title: 'Allergies et intolérances',
+				caption: 'Médicaments, environnement et aliments notés dans le dossier médical. Uniquement informatif.',
+			},
+			{
+				id: 'dieta',
+				title: 'Alimentation',
+				caption:
+					'Préférences et notes. Scannez un produit pour l’ajouter et être averti en cas d’allergie.',
 			},
 		],
 	},
@@ -270,8 +315,9 @@ export const fr: UI = {
 		points: [
 			'Clé maître dans Keychain / Keystore avec dérivation HKDF-SHA256',
 			"Pièces jointes (PDF, analyses) chiffrées sur l'appareil",
-			'Verrouillage par code PIN, schéma ou biométrie',
-			'Sauvegardes locales .pillsbak avec PBKDF2 + AES-256-GCM',
+			'IA hors ligne optionnelle : le modèle est téléchargé et ne tourne que sur votre téléphone',
+			'Verrouillage par code PIN, schéma ou biométrie (PBKDF2-HMAC-SHA256, 600 000 itérations)',
+			'Sauvegardes locales .pillsbak chiffrées avec Argon2id + AES-256-GCM',
 			"Pas de FCM ni d'analytics de symptômes par défaut",
 		],
 	},
@@ -286,10 +332,12 @@ export const fr: UI = {
 			period: 'pour toujours',
 			cta: 'Télécharger gratuitement',
 			features: [
-				"Jusqu'à 3 médicaments",
+				"Jusqu'à 2 profils",
+				"Jusqu'à 5 médicaments",
 				'Historique clinique 30 jours',
 				"Jusqu'à 5 rendez-vous ponctuels",
 				"Jusqu'à 3 comptes-rendus de laboratoire",
+				'PDF gratuit du cycle et de la grossesse',
 			],
 		},
 		paid: {
@@ -298,10 +346,10 @@ export const fr: UI = {
 			period: 'App Store / Google Play',
 			cta: 'Essayer Premium',
 			features: [
-				'Médicaments illimités',
+				'Profils et médicaments illimités',
 				'Historique clinique complet',
 				'Rendez-vous et comptes-rendus illimités',
-				'Export PDF des constantes, historique et cycle',
+				"Export PDF des constantes et de l'historique complet",
 				'Widget du planning du jour',
 			],
 		},
@@ -321,9 +369,19 @@ export const fr: UI = {
 					"Non. C'est un outil informatif pour organiser et observer vos données. Il ne remplace pas un avis médical, pharmaceutique ni un diagnostic professionnel.",
 			},
 			{
+				question: 'Que sont les alertes cliniques indicatives ?',
+				answer:
+					"Ce sont des bandeaux éducatifs qui croisent votre profil (allergies, pathologies, grossesse) avec médicaments, constantes ou analyses. Ils incluent un avertissement, ne posent pas de diagnostic et ne remplacent pas l'avis d'un professionnel.",
+			},
+			{
+				question: "L'IA hors ligne est-elle obligatoire ?",
+				answer:
+					"Non. Elle est optionnelle : vous pouvez télécharger un modèle sur l'appareil pour des conseils, des questions de consultation ou un court chat. L'inférence est locale et n'a lieu que lorsque vous appuyez ; sans modèle, l'app fonctionne de la même façon.",
+			},
+			{
 				question: "Puis-je l'utiliser pour plusieurs personnes ?",
 				answer:
-					'Oui. Les profils permettent à plusieurs personnes — par exemple une famille ou un aidant — de garder leurs données isolées sur le même appareil.',
+					'Oui. Les profils permettent à plusieurs personnes — par exemple une famille ou un aidant — de garder leurs données isolées sur le même appareil (gratuit jusqu’à 2 ; davantage avec Premium).',
 			},
 			{
 				question: 'Sur quels appareils fonctionne-t-elle ?',
@@ -333,7 +391,7 @@ export const fr: UI = {
 			{
 				question: 'Mes données sont-elles en sécurité ?',
 				answer:
-					'Oui. Sur Android et iOS, la base utilise SQLCipher avec une clé dans Keychain/Keystore. Les sauvegardes sont locales et chiffrées par mot de passe.',
+					'Oui. Sur Android et iOS, la base utilise SQLCipher avec une clé dans Keychain/Keystore. Les sauvegardes .pillsbak sont locales et utilisent Argon2id + AES-256-GCM ; le verrouillage, PBKDF2 avec 600 000 itérations.',
 			},
 			{
 				question: 'Quels liens pills:// utilisent les commandes vocales ?',
@@ -351,7 +409,7 @@ export const fr: UI = {
 	cta: {
 		title: "Prenez soin de vos prises dès aujourd'hui",
 		description:
-			'Téléchargez Pills et gardez votre calendrier de prises, journal de santé et cycle menstruel à portée de main — chiffrés sur votre appareil.',
+			'Téléchargez Pills et gardez votre calendrier de prises, journal, cycle et grossesse à portée de main — chiffrés sur votre appareil.',
 		availableOn: 'Disponible sur',
 		appStore: 'App Store',
 		googlePlay: 'Google Play',

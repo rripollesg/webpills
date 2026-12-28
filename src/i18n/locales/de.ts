@@ -4,10 +4,10 @@ export const de: UI = {
 	meta: {
 		title: 'Pills — Ihre Gesundheit, verschlüsselt in der Tasche',
 		description:
-			'Medikamentenerinnerungen, klinische Historie, Tagebuch mit Körperkarte, Menstruationszyklus und Vitalwerte mit Schlaf und Wearables. CGM-Glukose und Scan in 6 Ländern. Daten bleiben verschlüsselt auf dem Gerät.',
+			'Medikamentenerinnerungen, klinische Historie, Tagebuch mit Körperkarte, Zyklus und Schwangerschaft, Vitalwerte mit CGM und Schlaf, orientierende klinische Hinweise und optionale Offline-KI. Scan in 6 Ländern. Daten bleiben verschlüsselt auf dem Gerät.',
 		keywords:
-			'Pills, Medikamente, Pillenerinnerung, klinische Historie, Gesundheitstagebuch, Menstruationszyklus, Vitalwerte, Privatsphäre, Verschlüsselung, Android, iOS',
-		copyright: '© Serefor · Pills 2025',
+			'Pills, Medikamente, Pillenerinnerung, klinische Historie, Gesundheitstagebuch, Menstruationszyklus, Schwangerschaft, Vitalwerte, Offline-KI, Privatsphäre, Verschlüsselung, Android, iOS',
+		copyright: '© Serefor · Pills 2026',
 	},
 	nav: {
 		features: 'Funktionen',
@@ -26,14 +26,14 @@ export const de: UI = {
 		titleBefore: 'Ihre Medikation und Gesundheit,',
 		titleAccent: 'verschlüsselt in Ihrer Tasche',
 		description:
-			'Pills erinnert an jede Einnahme, speichert Ihre klinische Historie, Ihr Körperkarten-Tagebuch und Ihren Zyklus. Vitalwerte zum Hinzufügen, CGM-Glukose und Scan in 6 Ländern — alles verschlüsselt auf Ihrem Gerät.',
+			'Pills erinnert an jede Einnahme und speichert Ihre klinische Historie, Ihr Tagebuch, Ihren Zyklus und Ihre Schwangerschaft. CGM, Schlaf, orientierende klinische Hinweise und optionale Offline-KI — alles verschlüsselt auf Ihrem Gerät.',
 		ctaPrimary: 'Pills herunterladen',
 		ctaSecondary: 'Alle Funktionen ansehen',
 	},
 	stats: {
 		items: [
 			{ value: 'TV', label: 'Erinnerungen & Pills TV' },
-			{ value: '7', label: 'Oberflächensprachen' },
+			{ value: '8', label: 'Oberflächensprachen' },
 			{ value: '6+', label: 'Hinzufügbare Vitalwerte' },
 			{ value: 'AES-256', label: 'Verschlüsselte Backups' },
 		],
@@ -41,6 +41,11 @@ export const de: UI = {
 			'CGM-GLUKOSE AUTO-SYNC',
 			'SCHLAF & WEARABLES',
 			'LABOR-OCR',
+			'OPTIONALE OFFLINE-KI',
+			'SCHWANGERSCHAFTSBEGLEITUNG',
+			'ORIENTIERENDE KLINISCHE HINWEISE',
+			'GEWOHNHEITEN & ERNÄHRUNG',
+			'ALLERGIEN',
 			'SPRACHBEFEHLE',
 			'ANDROID-WIDGETS',
 			'PILLS TV',
@@ -55,7 +60,7 @@ export const de: UI = {
 		eyebrow: 'Funktionen',
 		title: 'Alles, was Sie für Ihre Gesundheit brauchen',
 		description:
-			'Eine App für Medikation, klinische Historie, Tagebuch, Zyklus, Vitalwerte und Schlaf — damit Ihre Daten Ihr Gerät nicht verlassen.',
+			'Medikation, Historie, Allergien, Ernährung, Tagebuch, Zyklus, Schwangerschaft, Vitalwerte und optionale KI auf dem Gerät — damit Ihre Daten Ihr Handy nicht verlassen.',
 		items: [
 			{
 				icon: 'calendar',
@@ -73,25 +78,49 @@ export const de: UI = {
 				icon: 'clipboard',
 				title: 'Klinische Historie',
 				description:
-					'Notizen, Termine, Ärzteteam und Laborberichte mit OCR. Einheitliche Timeline nur lesend, um den Kontext zu bewahren.',
+					'Notizen, Termine, Laborberichte mit OCR und gelernten Aliasen. Optionale Zusammenfassung vor dem PDF; einheitliche Timeline.',
+			},
+			{
+				icon: 'leaf',
+				title: 'Allergien und Ernährung',
+				description:
+					'Allergien, Unverträglichkeiten und Ernährungsvorlieben erfassen. Produkt scannen, hinzufügen und bei Allergiekonflikt gewarnt werden. Nur informativ.',
 			},
 			{
 				icon: 'heart',
 				title: 'Vitalwerte & Schlaf',
 				description:
-					'Blutdruck, Glukose mit CGM-Auto-Sync, Schlaf und Ruhepuls von Wearables (Health Connect), BMI, Temperatur und SpO₂.',
+					'Blutdruck, Glukose mit CGM-Auto-Sync, Schlaf und Ruhepuls (Health Connect), Diagramme mit Referenzlinien sowie BMI, Temperatur und SpO₂.',
 			},
 			{
 				icon: 'droplet',
 				title: 'Menstruationszyklus',
 				description:
-					'Kalender, täglicher Fluss, Periodenvorhersage und fruchtbares Fenster. Verknüpfen Sie Ihre orale Verhütung mit dem Tracking.',
+					'Kalender, täglicher Fluss, Schwangerschaftstest und verlässlichere Vorhersage bei stabilem Zyklus. Eigenes PDF kostenlos.',
+			},
+			{
+				icon: 'baby',
+				title: 'Schwangerschaftsbegleitung',
+				description:
+					'Hub nach Trimestern: Messwerte, Tagebücher, Wehen und pränataler Leitfaden. Eigener PDF-Bericht kostenlos.',
 			},
 			{
 				icon: 'body',
 				title: 'Körperkarten-Tagebuch',
 				description:
-					'Zonen markieren, VAS-Intensität 0–10 und lokale ICD-10-Hinweise. Alles offline auf Ihrem Gerät berechnet.',
+					'Zonen markieren, VAS-Intensität 0–10 und lokale ICD-10-Hinweise (auch Becken ↔ Zyklus). Alles offline auf Ihrem Gerät.',
+			},
+			{
+				icon: 'spark',
+				title: 'Optionale Offline-KI',
+				description:
+					'Laden Sie ein Modell auf Ihr Gerät für Tipps, Fragen für den Arztbesuch, verständliche Dosierungshinweise und einen kurzen Chat. Nur auf Tipp; keine Cloud.',
+			},
+			{
+				icon: 'alert',
+				title: 'Orientierende klinische Hinweise',
+				description:
+					'Lehrreiche Banner je nach Profil × Medikation, Vitalwerten oder Laborwerten (Allergie, Schwangerschaft×NSAR, Hypertonie, Diabetes, Niere…). Sie stellen keine Diagnose.',
 			},
 			{
 				icon: 'mic',
@@ -103,7 +132,7 @@ export const de: UI = {
 				icon: 'users',
 				title: 'Multi-Profil',
 				description:
-					'Mehrere Personen auf einem Gerät, jeweils mit isolierter Medikation, Tagebuch und Zyklus.',
+					'Mehrere Personen auf einem Gerät. Erkrankungen, Allergien, Gewohnheiten und Ernährungsnotizen pro Profil.',
 			},
 			{
 				icon: 'tv',
@@ -137,21 +166,21 @@ export const de: UI = {
 			},
 		},
 		cycle: {
-			eyebrow: 'Menstruationszyklus',
-			title: 'Kalender, Analyse und Zyklusvorhersage',
+			eyebrow: 'Zyklus und Schwangerschaft',
+			title: 'Zyklus, stabile Vorhersage und Schwangerschaftsbegleitung',
 			description:
-				'Erfassen Sie täglich Fluss und Symptome, sehen Sie Phasen im Monatskalender und erhalten Sie Hinweise zur nächsten Periode und zum geschätzten fruchtbaren Fenster.',
+				'Erfassen Sie Fluss, Symptome und Schwangerschaftstest. Bei stabilem Zyklus nutzt die Vorhersage Ihren Durchschnitt. Aktivieren Sie den Schwangerschafts-Hub mit Trimester-Leitfaden und eigenem PDF.',
 			bullets: [
-				'Regelmäßigkeitsanalyse (NORMAL / ABNORMAL) mit Diagramm',
-				'Bearbeitbare Periodenhistorie ohne Verlust Ihrer Symptome',
-				'Dedizierter Zyklus-PDF-Bericht',
-				'Ersetzt weder Verhütung noch Diagnose',
+				'Schwangerschaftstest im Tagesprotokoll (positiv → pränataler Leitfaden)',
+				'Vorhersage mit dem Durchschnitt Ihrer Historie bei stabilem Zyklus',
+				'Kostenloses PDF für Zyklus oder Schwangerschaftsverlauf',
+				'Nur orientierend: ersetzt weder Verhütung noch geburtshilfliche Beratung',
 			],
 			mock: {
 				phaseLabel: 'Aktuelle Phase',
 				phase: 'Follikel- / Lutealphase',
 				ovulation: 'Eisprung in 3 Tagen',
-				nextPeriod: 'Nächste Periode in 17 Tagen',
+				nextPeriod: 'Nächste Periode in 17 Tagen (stabiler Zyklus)',
 				button: 'Periodenende heute markieren',
 			},
 		},
@@ -160,7 +189,7 @@ export const de: UI = {
 		eyebrow: 'Screenshots',
 		title: 'Die App, wie Sie sie täglich nutzen',
 		description:
-			'Medikation, klinische Historie, Tagebuch, Vitalwerte mit Schlaf und Zyklus.',
+			'Medikation, klinische Historie, Allergien, Ernährung, Tagebuch, Vitalwerte, Zyklus und Schwangerschaft.',
 		gallery: [
 			{
 				id: 'historial',
@@ -195,12 +224,28 @@ export const de: UI = {
 			{
 				id: 'ciclo-registro',
 				title: 'Zyklusprotokoll',
-				caption: 'Täglicher Fluss, Symptome und Ausfluss mit Schnellauswahl.',
+				caption: 'Täglicher Fluss, Symptome, Schwangerschaftstest und Schnellauswahl.',
 			},
 			{
 				id: 'perfil',
 				title: 'Profil & Einstellungen',
-				caption: 'Multi-Profil, biometrische Sperre und Präferenzen.',
+				caption: 'Multi-Profil, Gewohnheiten, Ernährung, optionale Offline-KI und biometrische Sperre.',
+			},
+			{
+				id: 'familia',
+				title: 'Familiäre Vorbelastung',
+				caption: 'Familienkarte mit vermerkten Erkrankungen je Verwandtschaft. Nur informativ.',
+			},
+			{
+				id: 'alergias',
+				title: 'Allergien und Unverträglichkeiten',
+				caption: 'Arzneimittel-, Umwelt- und Lebensmittelallergien im Arztbericht. Nur informativ.',
+			},
+			{
+				id: 'dieta',
+				title: 'Ernährung',
+				caption:
+					'Vorlieben und Notizen. Produkt scannen, um es hinzuzufügen, und bei Allergiekonflikt gewarnt werden.',
 			},
 		],
 	},
@@ -270,8 +315,9 @@ export const de: UI = {
 		points: [
 			'Master-Schlüssel in Keychain / Keystore mit HKDF-SHA256-Ableitung',
 			'Anhänge (PDFs, Laborberichte) auf dem Gerät verschlüsselt',
-			'Sperre mit PIN, Muster oder Biometrie',
-			'Lokale .pillsbak-Backups mit PBKDF2 + AES-256-GCM',
+			'Optionale Offline-KI: Das Modell wird heruntergeladen und läuft nur auf Ihrem Handy',
+			'Sperre mit PIN, Muster oder Biometrie (PBKDF2-HMAC-SHA256, 600.000 Iterationen)',
+			'Lokale .pillsbak-Backups verschlüsselt mit Argon2id + AES-256-GCM',
 			'Kein FCM und keine Symptom-Analytics standardmäßig',
 		],
 	},
@@ -286,10 +332,12 @@ export const de: UI = {
 			period: 'für immer',
 			cta: 'Kostenlos laden',
 			features: [
-				'Bis zu 3 Medikamente',
+				'Bis zu 2 Profile',
+				'Bis zu 5 Medikamente',
 				'Klinische Historie 30 Tage',
 				'Bis zu 5 Einzeltermine',
 				'Bis zu 3 Laborberichte',
+				'Kostenloses PDF für Zyklus und Schwangerschaft',
 			],
 		},
 		paid: {
@@ -298,10 +346,10 @@ export const de: UI = {
 			period: 'App Store / Google Play',
 			cta: 'Premium testen',
 			features: [
-				'Unbegrenzte Medikamente',
+				'Unbegrenzte Profile und Medikamente',
 				'Vollständige klinische Historie',
 				'Unbegrenzte Termine und Berichte',
-				'PDF-Export für Vitalwerte, Historie und Zyklus',
+				'PDF-Export für Vitalwerte und vollständige Historie',
 				'Widget Tagesplan',
 			],
 		},
@@ -321,9 +369,19 @@ export const de: UI = {
 					'Nein. Es ist ein Informationswerkzeug zum Organisieren und Beobachten Ihrer Daten. Es ersetzt keine ärztliche, pharmazeutische oder professionelle Diagnoseberatung.',
 			},
 			{
+				question: 'Was sind orientierende klinische Hinweise?',
+				answer:
+					'Das sind lehrreiche Banner, die Ihr Profil (Allergien, Erkrankungen, Schwangerschaft) mit Medikation, Vitalwerten oder Laborwerten abgleichen. Sie enthalten einen Hinweis, stellen keine Diagnose und ersetzen kein professionelles Urteil.',
+			},
+			{
+				question: 'Ist die Offline-KI verpflichtend?',
+				answer:
+					'Nein. Sie ist optional: Sie können ein Modell auf Ihr Gerät laden für Tipps, Fragen für den Arztbesuch oder einen kurzen Chat. Die Berechnung erfolgt lokal und nur, wenn Sie tippen; ohne Modell funktioniert die App genauso.',
+			},
+			{
 				question: 'Kann ich es für mehrere Personen nutzen?',
 				answer:
-					'Ja. Profile ermöglichen es mehreren Personen — z. B. einer Familie oder einer Pflegeperson — ihre Daten auf demselben Gerät getrennt zu halten.',
+					'Ja. Profile ermöglichen es mehreren Personen — z. B. einer Familie oder einer Pflegeperson — ihre Daten auf demselben Gerät getrennt zu halten (kostenlos bis zu 2; mehr mit Premium).',
 			},
 			{
 				question: 'Auf welchen Geräten funktioniert es?',
@@ -333,7 +391,7 @@ export const de: UI = {
 			{
 				question: 'Sind meine Daten sicher?',
 				answer:
-					'Ja. Auf Android und iOS nutzt die Datenbank SQLCipher mit einem Schlüssel in Keychain/Keystore. Backups sind lokal und passwortverschlüsselt.',
+					'Ja. Auf Android und iOS nutzt die Datenbank SQLCipher mit einem Schlüssel in Keychain/Keystore. Lokale .pillsbak-Backups nutzen Argon2id + AES-256-GCM; die Sperre nutzt PBKDF2 mit 600.000 Iterationen.',
 			},
 			{
 				question: 'Welche pills://-Links nutzen Sprachbefehle?',
@@ -351,7 +409,7 @@ export const de: UI = {
 	cta: {
 		title: 'Kümmern Sie sich heute um Ihre Medikation',
 		description:
-			'Laden Sie Pills herunter und behalten Sie Einnahmekalender, Gesundheitstagebuch und Zyklus griffbereit — verschlüsselt auf Ihrem Gerät.',
+			'Laden Sie Pills herunter und behalten Sie Einnahmekalender, Tagebuch, Zyklus und Schwangerschaft griffbereit — verschlüsselt auf Ihrem Gerät.',
 		availableOn: 'Erhältlich bei',
 		appStore: 'App Store',
 		googlePlay: 'Google Play',

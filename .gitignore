@@ -3,6 +3,7 @@ dist/
 .astro/
 *.apk
 !public/downloads/**/*.apk
+*.litertlm
 *.pem
 *.key
 .DS_Store

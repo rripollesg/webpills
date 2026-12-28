@@ -1,3 +1,7 @@
-# APKs >100MB: hosted on GitHub Releases (see src/config/downloads.ts)
-public/downloads/**/*.apk
+# Large binaries: hosted on GitHub Releases (see src/config/downloads.ts)
 *.apk
+*.litertlm
+public/downloads/**
+dist/
+.env*
+.vercel
